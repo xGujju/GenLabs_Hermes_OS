@@ -1,0 +1,13 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A speed proof card composition using step-flow layout in deep volumetric cinematic space against #0b0f1a matte charcoal void. Top zone: a massive frosted glassmorphic 3D timer element — a circular countdown ring with volumetric orange #ff6a00 emission tracing 270 degrees of the ring, physically glowing with subsurface scattering, the number displayed inside as a holographic data readout. Left column: 3 stepping-stone 3D podiums stacked vertically, each holding a glowing 3D glass hologram icon — Step 1: upload arrow icon (luminous crystal), Step 2: style palette icon (spectral prism), Step 3: checkmark completion icon (holographic green-white). Luminescent energy streams connecting each step downward. Center-right: a fashion item — a premium folded shirt or jacket rendered with macro-detail surface rendering showing fabric weave texture, resting on an energized physical plinth with #ff6a00 rim glow. Behind the product: implied infinite output multiplicity — same garment repeated at diminishing scale receding into cinematic depth. Bottom: a frosted glassmorphic slab showing the speed timeline.
+
+CRITICAL TEXT RULES — render these exact Thai strings:
+TOP TITLE: "ภาพเสื้อผ้าพร้อมใน 4 นาที" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, white #ffffff, physical 3D typographic presence, upper frame protected dark zone
+TIMER DISPLAY: "4:00" — massive holographic luminous digit rendering inside the countdown ring, white with orange glow
+STEP 1 LABEL: "อัปโหลดรูป" — crisp UI-grade Thai typography, white, beside step 1 podium
+STEP 2 LABEL: "เลือกสไตล์" — crisp white, beside step 2 podium
+STEP 3 LABEL: "เสร็จ!" — crisp white, beside step 3 podium
+BOTTOM CTA: "ลูกค้าต้องการภาพด่วน? GenLabs ทำได้ทันที" — bold white, bottom frame, text in protected dark zone
+
+STYLE: Octane render quality, step-flow speed proof, cinematic Z-axis depth, physically based rendering, holographic timer element
+COLORS: #0b0f1a background, #05070d deep void edges, #ff6a00 timer ring and podium glow and energy streams, #ff7a1a warm accent halo, #ffffff all text and step labels
+Reserve clean top-center logo area — do not render GenLabs logo in image.

@@ -1,0 +1,39 @@
+{
+  "commercial_id": "COMM-20260405-002",
+  "product_name": "Chef Brother Ghost Pepper Devil Spicy",
+  "description": "Chef Brother Ghost Pepper Devil Spicy instant noodles — jet black packaging with fire/flame graphics, real ghost pepper ingredient, dark black noodles, Devil Spicy intensity branding",
+  "benefits": "Extreme ghost pepper spice intensity, visually striking dark black noodles, real ghost pepper as hero ingredient, Devil Spicy branding with maximum heat payoff",
+  "audience": "Thai snack and spice lovers 18-35, office workers, Gen Z and millennial spice seekers, social media audience who want extreme food experiences",
+  "concept": "Office Lunch Chaos — A cool beautiful Thai woman eats Chef Brother Ghost Pepper Devil Spicy noodles at her office desk during lunch. The spice triggers a chain reaction across the office — coworkers cry, papers fly, the AC blasts. She keeps eating, completely unbothered, headphones on. Office destroyed. Bowl empty. Zero regrets.",
+  "animation_style": "pixar",
+  "style_anchor": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh",
+  "character_roster": [
+    {
+      "name": "Her",
+      "role": "protagonist",
+      "age_build": "Thai woman, mid-20s, slender, striking Pixar-style features with high cheekbones",
+      "face_hair": "fair light-yellow Thai skin tone, expressive almond eyes with natural lashes, long beautiful flowy dark hair — silky and slightly wavy, moves naturally with Pixar hair physics",
+      "clothing": "fitted dark blazer over clean white tee, minimal gold jewelry",
+      "distinctive": "matte black over-ear headphones — worn around neck at start, moved to over ears at first bite as a power move; never shows discomfort despite office chaos",
+      "reference_frame": 1
+    }
+  ],
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Noodles_002/Noodles_Reference.webp",
+  "product_analysis": {
+    "product_name": "Chef Brother Ghost Pepper Devil Spicy",
+    "product_category": "food",
+    "product_type": "instant noodles",
+    "core_benefit": "Extreme ghost pepper spice — one of the world's hottest peppers in instant noodle form",
+    "selling_angles": [
+      "Real ghost pepper as the hero ingredient — not artificial heat",
+      "Devil Spicy intensity branding — maximum heat payoff guaranteed",
+      "Dark black noodles — visually striking and unlike any other instant noodle"
+    ],
+    "pain_solved": "Boring, bland desk lunches with no excitement or intensity",
+    "target_emotion": "Thrill, pride, cool confidence — the feeling of being someone who can handle the heat while everyone else crumbles",
+    "tone_direction": "appetite-driven, dark, dramatic, intense — fire energy throughout, cool confidence over chaos, two-world color contrast between pale office and dark fire zone",
+    "commercial_hook": "อาหารกลางวันน่าเบื่อ... ทุกวัน"
+  },
+  "date": "2026-04-05"
+}

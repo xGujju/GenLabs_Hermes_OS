@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "ffmpeg-analyse-video": {
+      "source": "fabriqaai/ffmpeg-analyse-video-skill",
+      "sourceType": "github",
+      "computedHash": "27ef1ac8a0353aef31d161e53aec089968ff9f95530c5e2fd4b5bff50ed471e6"
+    }
+  }
+}

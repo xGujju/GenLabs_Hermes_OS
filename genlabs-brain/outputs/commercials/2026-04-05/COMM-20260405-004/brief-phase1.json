@@ -1,0 +1,144 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Corset Bones — The Architecture",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Extreme close-up macro fashion photography of a deep burgundy structured corset dress bodice. The boned ribbing fills the frame — architectural bands of dark wine-red fabric, each bone casting a precise shadow into the channel beside it. Wide structured velvet straps visible at the top edge. Chiaroscuro lighting from the right, deep inky shadows in the valleys between each bone. The fabric surface is dense, rich, and tactile. Black luxury backdrop, completely out of focus. Vogue editorial color grade: saturated deep burgundy, warm gold rim light grazing the bone edges, near-black shadow. Razor-sharp focus on fabric architecture. No face, no body — the dress alone."
+    },
+    {
+      "number": 2,
+      "scene_title": "Tulle Stripes — The Texture",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Extreme close-up macro fashion photography of deep burgundy horizontal tulle and mesh fabric. The horizontal stripe banding fills the entire 9:16 frame — layers of sheer dark wine-red mesh creating repeating horizontal lines, each layer slightly translucent. Warm chandelier light filters through the sheer panels, creating subtle depth variation between opaque bands and transparent ones. Abstract and beautiful — pure textile art. Razor-sharp focus on the nearest stripe layer, background stripes dissolving into bokeh. Vogue editorial color grade: saturated deep burgundy, warm gold light threading through the sheer, rich inky blacks. No face visible."
+    },
+    {
+      "number": 3,
+      "scene_title": "Sweetheart Neckline — The Reveal Begins",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Low angle close-up fashion editorial shot looking upward along the front of a deep burgundy structured corset dress. The sweetheart neckline curves at the top of frame. The woman's chin and long elegant neck are barely visible above the neckline — jaw sharp, expression unseen, collarbone graceful. The boned corset bodice fills the lower frame in dramatic upward perspective, the architectural ribbing magnified. Deep shadow under the sweetheart neckline, warm rim light on the collarbone and strap edges. Chandelier bokeh glowing above. Deep burgundy palette, strong chiaroscuro, fashion editorial. Face deliberately not shown — mystery before the reveal."
+    },
+    {
+      "number": 4,
+      "scene_title": "The Hand — First Sign of the Woman",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Close-up fashion editorial. A woman's elegant hand — manicured nails in deep burgundy-red exactly matching the dress — presses flat against the horizontal tulle stripe skirt, smoothing it in a deliberate, composed gesture. Fingers slightly spread, palm resting on dark mesh fabric. The tulle stripe texture under the hand creates rich layered depth. The contrast between the burgundy-red nails and the dark mesh banding is the visual focal point. Warm side light from the right, deep shadow to the left. Dark luxury background, shallow depth of field. Vogue Thailand editorial color grade. No face visible — the hand speaks first."
+    },
+    {
+      "number": 5,
+      "scene_title": "The Mirror — Full Dress, Face Unseen",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. A woman stands facing a tall ornate gold-framed mirror in a luxury dressing room, her back to the camera. In the mirror's reflection: the full length of the deep burgundy structured corset midi dress from the front — sweetheart neckline, boned bodice, horizontal tulle stripe skirt to mid-calf. Her dark hair is in an elegant architectural gala updo. Her face is a glimpse — profile barely discernible, expression unseen. The dressing room: warm champagne walls, soft vanity lighting, a crystal chandelier glowing in the reflection. Tension before the reveal. Deep burgundy and warm champagne gold palette. Vogue editorial."
+    },
+    {
+      "number": 6,
+      "scene_title": "The Arrival — Car Door Opens",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. Night exterior shot at a grand gala venue entrance. A luxury black car door swings open from inside — the red carpet stretches ahead under bright venue lights, velvet rope barriers on both sides, uniformed staff standing at attention. Press photographers' camera flashes explode in bursts. From the open car door, a deep burgundy horizontal tulle midi dress hem and a thin strappy gold stiletto heel emerge, stepping onto the red carpet. The rest of the figure unseen. The dress hem catches the flash light, the tulle stripe banding vivid against the red carpet. Cinematic Versace campaign energy. Dark night sky, warm venue lights beyond."
+    },
+    {
+      "number": 7,
+      "scene_title": "Stiletto Hits Red Carpet",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Ground-level extreme close-up fashion editorial shot. Camera at red carpet level, looking up and forward. A strappy gold stiletto heel strikes the red carpet with one powerful, deliberate step. The deep burgundy horizontal tulle skirt hem swirls at ankle level above, fabric catching the light. The red velvet carpet texture fills the lower frame. Camera flash explosions burst in the background creating starburst light effects. The full length of the dress is visible above as a silhouette against the blazing camera flashes. Low angle perspective — she is monumental from the ground. Editorial. Cinematic. Iconic."
+    },
+    {
+      "number": 8,
+      "scene_title": "The Back — Full Dress Before Entry",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. Full body shot from directly behind. A woman stands with her back to the camera, facing the grand gala entrance ahead. The deep burgundy structured corset midi dress is fully visible from behind — the boned bodice structure tapering to the waist, the horizontal tulle stripe skirt falling to mid-calf, the wide velvet straps crossing the back. Her dark hair is in a perfect architectural gala updo. Beyond her: a grand entrance with towering Corinthian columns, warm golden chandeliers blazing ahead, elegantly dressed guests in the middle distance beginning to turn. The moment before she enters. Chiaroscuro. Versace campaign."
+    },
+    {
+      "number": 9,
+      "scene_title": "The Face Reveal — Icon Unveiled",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic Vogue Thailand fashion editorial portrait. THE FIRST FULL FACE REVEAL. A strikingly beautiful Thai woman turns to face the camera. She wears the deep burgundy structured corset midi dress. Her expression is composed, powerful, and completely untouchable — not one trace of a smile, not one flicker of warmth. Her gaze is direct, cold, and commanding. Deep burgundy-crimson lip. Sculpted cheekbones with sharp highlight and contour shadow. Dramatic smoky eye with black precision liner. Thin gold drop earrings. Sleek dark gala updo. Single warm key light from the right sculpting her face architecture. Deep shadow on the left. This is the face of an icon. Chiaroscuro. Vogue."
+    },
+    {
+      "number": 10,
+      "scene_title": "Wide Hero — She Owns the Entrance",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. Full body wide hero establishing shot. A woman stands dead centre before a grand gala entrance — tall Corinthian columns flanking both sides, a blazing chandelier directly above her like a crown, elegantly dressed guests blurred and parting on both sides. She stands perfectly still: chin raised, both arms relaxed at sides, looking straight ahead — not at the camera. She wears the deep burgundy structured corset midi dress in full view. Strappy gold stilettos. Sleek dark updo. She is the still, composed centre of the composition. Warm golden chandelier light, deep burgundy and warm gold palette. Versace campaign establishing power shot."
+    },
+    {
+      "number": 11,
+      "scene_title": "The Threshold — Ballroom Doors Open",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. The grand ballroom double doors swing open wide. An explosion of warm golden light floods from the ballroom interior into the dark foyer. Centred in the doorway: a woman's silhouette — the deep burgundy structured corset midi dress silhouette unmistakable against the golden backlight behind her. The ballroom beyond: chandeliers blazing, polished marble floor reflecting warm light, elegantly dressed guests inside turning their heads toward the doorway. She stands motionless at the threshold, hands at sides, chin up. Dark dramatic foreground, golden backlight halo. The threshold moment. Cinematic. Iconic."
+    },
+    {
+      "number": 12,
+      "scene_title": "The Walk — Slow Motion Entrance",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. Full body tracking shot of a woman walking forward into the grand ballroom. She moves with total composure and physical power — chin up, posture perfect, gaze straight ahead, expression cold and neutral. The deep burgundy horizontal tulle skirt swirls and catches the chandelier light as she walks, the fabric moving beautifully with each stride. Her dark gala updo stays impeccable. Strappy gold stilettos strike the polished marble floor. The grand ballroom surrounds her: chandeliers blazing overhead, tall columns, guests instinctively parting. Slow-motion quality — every detail of dress movement captured. Vogue Thailand Versace campaign hero motion frame."
+    },
+    {
+      "number": 13,
+      "scene_title": "The Crowd Reacts",
+      "characters_in_frame": [],
+      "needs_product_ref": false,
+      "prompt": "Photorealistic fashion editorial. Wide shot of the grand ballroom crowd reacting. Elegantly dressed Thai high-society guests — men in black tuxedos with bow ties, women in luxury gowns with statement jewellery — all turning their heads in the same direction toward the left of frame. Camera flashes erupting from multiple phones raised. Faces lit in staggered bursts of flash light: expressions of curiosity, admiration, quiet recognition. The ballroom background: warm golden chandeliers, tall Corinthian columns, polished marble floor. The subject of their attention is off-frame — their reaction is the story. Vogue editorial color grade. Warm golden tones."
+    },
+    {
+      "number": 14,
+      "scene_title": "Eyes Forward — The Power of Indifference",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic Vogue fashion editorial portrait. Close-up on a beautiful Thai woman's face as she moves through the ballroom. She looks straight ahead — not at the camera, not at the guests reacting around her. Her expression is composed, cold, and magnificently indifferent to the attention. She acknowledges nothing. She needs nothing. Deep burgundy-crimson lip. Sculpted cheekbones. Dramatic smoky eye. Dark gala updo with face-framing tendrils. Warm chandelier light from above bathing her face. Camera flashes strobing in the defocused background. The power of not acknowledging it. She is untouchable. She already knows."
+    },
+    {
+      "number": 15,
+      "scene_title": "Low Angle — She Is Monumental",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. Extreme low angle shot — camera at floor level looking directly upward. A woman walks forward over the camera: the deep burgundy horizontal tulle skirt fills the lower frame, the boned corset bodice above, the sweetheart neckline, the long elegant neck, the chin raised high — and above her a blazing grand chandelier like a crown of light. The perspective is iconic and monumental. The polished marble floor beneath her strappy gold stilettos mirrors the chandelier. Dramatic upward perspective, warm golden chandelier light, deep burgundy against warm gold and white marble. Versace campaign iconic low angle. She towers."
+    },
+    {
+      "number": 16,
+      "scene_title": "She Owns the Room",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic fashion editorial. Wide ballroom shot from a slightly elevated angle looking down into the grand space. The ballroom in full: towering chandeliers, Corinthian columns, polished marble floors, elegantly dressed guests throughout. But the eye goes immediately to the centre: a woman in a deep burgundy structured corset midi dress walking the grand hall with complete composure. Everyone around her is instinctively oriented toward her — conversations pausing, heads turning, bodies angling. She is the still, composed, inevitable centre of the room. Warm golden light. Deep burgundy focal point against warm whites and golds. She owns everything without trying."
+    },
+    {
+      "number": 17,
+      "scene_title": "Top of the Staircase — The Glance Back",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic Vogue fashion editorial. A woman stands at the top of a grand marble staircase. She is positioned in three-quarter rear — mostly facing away from camera, one hand resting lightly on the ornate gold railing. She turns her head back over her left shoulder to look back at the ballroom below — the look is serene, knowing, absolute. The deep burgundy horizontal tulle skirt lies against the marble steps, the dress in full rear view. The ballroom below glows with warm golden chandelier light, guests small in the background. This is the iconic fashion pose — the pause at the pinnacle, looking back at everything she has already owned. Deep burgundy and warm marble palette."
+    },
+    {
+      "number": 18,
+      "scene_title": "The Definitive Frame — SUAY",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic Vogue fashion editorial. THE DEFINITIVE FRAME. A woman stands at the top of the grand marble staircase, full body, front-facing, looking directly and coldly into the camera. Complete stillness. Total power. The deep burgundy structured corset midi dress in absolute perfection: sweetheart neckline, boned corset bodice with architectural ribbing, horizontal tulle stripe skirt to mid-calf — every detail sharp. Strappy gold stilettos. Sleek dark gala updo. Deep burgundy-crimson lip. A blazing grand chandelier directly behind her like a halo of warm gold light. The marble staircase descends below her into the ballroom. This is the dress. This is the woman. There is nothing else. Versace campaign hero frame. Untouchable."
+    },
+    {
+      "number": 19,
+      "scene_title": "Echo Cut — The Dress Breathes",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Extreme close-up macro fashion photography of deep burgundy horizontal tulle fabric in motion — the same texture from the opening frames, now alive and moving. The horizontal mesh stripe banding shifts and sways, the sheer layers catching warm chandelier light as the fabric moves. Abstract beauty — the dress breathing, the story closing. This is the visual echo of ACT 1: the same fabric, the same texture, but now it has been worn, it has entered the room, it has owned the night. Rich saturated deep burgundy, warm gold light threading through the sheer mesh panels, inky black background. Vogue editorial. The dress has the final word."
+    },
+    {
+      "number": 20,
+      "scene_title": "Title Card — SUAY",
+      "characters_in_frame": ["Suay"],
+      "needs_product_ref": true,
+      "prompt": "Photorealistic Vogue fashion editorial. FINAL BRAND FRAME. A woman stands full length, front-facing, looking directly into the camera with a cold, final, absolute gaze. The deep burgundy structured corset midi dress in full: sweetheart neckline, boned corset bodice, horizontal tulle stripe skirt to mid-calf, strappy gold stilettos, thin gold earrings. Background: clean dark luxury — near-black with the faintest warm chandelier bokeh. No crowd. No staircase. Just her. And the dress. She has arrived. She has owned every room. She is done performing. The composition is perfectly centred, clean, still. A graphic title card in thin elegant white serif lettering: SUAY — positioned at the lower third of frame. This is the brand. Everything else falls away."
+    }
+  ]
+}

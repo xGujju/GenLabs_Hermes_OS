@@ -1,0 +1,48 @@
+{
+  "commercial_id": "COMM-20260405-003",
+  "product_name": "Karamucho กรามโจ รสช็อตชิลลี่",
+  "description": "Koikeya Karamucho Hot Chilli potato chips 88g — bold Japanese-Thai snack brand, ridged chips with intense chilli coating, iconic black packaging with red/yellow typography",
+  "benefits": "Intense addictive spicy heat, ridged texture delivers maximum chilli per bite, legendary Japanese spice heritage now in Thailand",
+  "audience": "Thai snack lovers 13-35, chilli-heat seekers, family snack occasions, Gen Z and millennial social media audience",
+  "concept": "The Heist — Thai kid (5-7yo) sneaks grandpa's Karamucho chips while he sleeps, first bite triggers massive CGI spice eruption, grandpa wakes up unbothered, takes the bag back, eats one chip with zero reaction, goes back to bed. Thai slapstick exaggeration throughout.",
+  "animation_style": "hyperrealistic",
+  "style_anchor": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail",
+  "character_roster": [
+    {
+      "name": "Grandpa",
+      "role": "supporting",
+      "age_build": "Thai elderly man, early 70s, slightly round build",
+      "face_hair": "round wrinkled face, warm brown weathered skin, short white hair",
+      "clothing": "white เสื้อกล้าม sleeveless undershirt, green-brown plaid กางเกงขาก๊วย shorts, worn rubber slippers",
+      "distinctive": "thick reading glasses pushed up on forehead, rubber slippers",
+      "reference_frame": 1
+    },
+    {
+      "name": "Kid",
+      "role": "protagonist",
+      "age_build": "Thai boy, 5-7 years old, chubby cheeks, round face",
+      "face_hair": "round face, warm brown skin, bright wide dark eyes, short black hair",
+      "clothing": "cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet",
+      "distinctive": "chubby fingers, dramatically expressive eyebrows",
+      "reference_frame": 3
+    }
+  ],
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Chips_001/Product_Chips.png",
+  "product_analysis": {
+    "product_name": "Karamucho",
+    "product_category": "snack",
+    "product_type": "potato chips, hot chilli flavor",
+    "core_benefit": "Intense addictive spicy heat that hits hard and keeps you coming back",
+    "selling_angles": [
+      "Legendary Japanese spice brand with decades of heat mastery",
+      "Ridged chips deliver maximum chilli coating per bite",
+      "The heat that challenges you — and wins every time"
+    ],
+    "pain_solved": "Boring snacks that don't deliver real excitement or heat",
+    "target_emotion": "Thrilling satisfaction, addictive pleasure, proud endurance",
+    "tone_direction": "appetite-driven, warm, craveable, social — amplified with Thai slapstick comedy exaggeration",
+    "commercial_hook": "ของตา มือที่สามไม่ควรแตะ"
+  },
+  "date": "2026-04-05"
+}

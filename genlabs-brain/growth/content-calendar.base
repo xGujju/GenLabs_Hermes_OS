@@ -1,0 +1,40 @@
+{
+  "filters": {
+    "and": [
+      {
+        "operator": "exists",
+        "field": "channel"
+      },
+      {
+        "operator": "exists",
+        "field": "publish-date"
+      }
+    ]
+  },
+  "views": [
+    {
+      "type": "table",
+      "name": "Content Calendar",
+      "columns": [
+        { "field": "file.name", "label": "Title" },
+        { "field": "channel", "label": "Channel" },
+        { "field": "format", "label": "Format" },
+        { "field": "status", "label": "Status" },
+        { "field": "publish-date", "label": "Publish Date" },
+        { "field": "audience", "label": "Audience" }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "By Channel",
+      "columns": [
+        { "field": "file.name", "label": "Title" },
+        { "field": "channel", "label": "Channel" },
+        { "field": "format", "label": "Format" },
+        { "field": "status", "label": "Status" },
+        { "field": "publish-date", "label": "Publish Date" }
+      ],
+      "groupBy": "channel"
+    }
+  ]
+}

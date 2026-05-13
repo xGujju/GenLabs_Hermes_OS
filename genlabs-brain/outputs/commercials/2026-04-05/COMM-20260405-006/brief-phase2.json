@@ -1,0 +1,7 @@
+{
+  "commercial_id": "COMM-20260405-006",
+  "voiceover_script": "หนูรอปู่หลับ... แล้วก็ขโมยกินทีละชิ้น\nโอ้โห เผ็ดจนลอย!\nแต่ปู่? กินแล้วหาว แล้วก็นอนต่อ\nกราแมโจ รสช็อตชิลลี่ — ของจริง แสบจริง",
+  "voice_direction": "Male Thai voiceover, warm comedic narrator tone. Fast pacing for setup sentences, slow dramatic pause before 'แต่ปู่?', deadpan delivery on punchline. Conversational, slight smirk in the voice. Not over-the-top — the comedy is in the restraint. Thai first throughout. ElevenLabs: stability 0.4, similarity_boost 0.75, style 0.6.",
+  "animation_prompt": "Photorealistic CGI rendering, volumetric light shafts through window, shallow depth-of-field with background bokeh, cinematic film grain texture, warm amber household lighting, natural cloth physics on Thai undershirt and shorts, realistic skin subsurface scattering, comedic physics for tears and steam using realistic fluid simulation, slow-motion crunch detail, gentle camera push-ins on emotional beats",
+  "music_prompt": "Playful Thai slapstick orchestral score. Begins with suspense pizzicato strings during heist approach sequence. Comedic sfx crash and cartoon boing on spice eruption impact moment. Soaring comedy orchestral swell during levitation peak. Deadpan single piano note on grandpa eating chip with zero reaction. Warm resolution with Thai traditional instrument flourish on final scheming grin. Upbeat tempo 120bpm, family-friendly, punchy sfx edits throughout."
+}

@@ -1,0 +1,144 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Her World",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Wide 9:16 shot of a Thai open-plan office at midday. Desaturated pale office — beige walls, flat fluorescent white overhead light, sad muted tones everywhere. Other workers eat limp convenience store sandwiches and pale rice boxes at their desks. CENTER FRAME: a Thai woman in her mid-20s sits at her desk with perfect composure — high cheekbones, fair light-yellow Thai skin tone, expressive almond eyes with natural lashes, long beautiful flowy dark hair silky and slightly wavy falling over her shoulder, fitted dark blazer over clean white tee, minimal gold jewelry, matte black over-ear headphones resting around her neck. She stares at her screen with quiet focused intensity. She looks like the most interesting person in the room. CHARACTER REFERENCE FRAME — establishes her face, hair, skin tone, blazer, headphones."
+    },
+    {
+      "number": 2,
+      "scene_title": "Sad Lunch Parade",
+      "characters_in_frame": [],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Close-up montage of sad desk lunches — tight 9:16 framing. Shot one: a limp pale convenience store sandwich on its wrapper, wilted lettuce, sad beige. Shot two: a flimsy plastic rice box with dull grey vegetables, no texture, no warmth. Shot three: a depressing salad with dry lettuce and pale dressing, barely touched. Each sits on a generic office desk. Fluorescent light drains all color. Bokeh softens sad coworkers in background — expressions matching the food: bored, resigned, going through motions. The world before Ghost Pepper. Completely desaturated Pixar palette."
+    },
+    {
+      "number": 3,
+      "scene_title": "The Black Bag",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": true,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones around her neck — identical to her reference frame. Medium 9:16 shot: she reaches into her desk drawer with quiet deliberate confidence. Her hand wraps around the Chef Brother Ghost Pepper Devil Spicy noodle package — jet black matte packaging, bold white/red GHOST PEPPER text, Devil Spicy label, Chef Brother cartoon chef and chipmunk mascot logo top-left, fire/flame graphics, matching the product reference image exactly — and pulls it out slowly. The instant the bag clears the drawer, the lighting in her immediate area subtly transforms — warmer rim lighting, deeper shadows, fire-orange glow traces the edges of the bag and her face. Her desk exists in its own visual dimension. Coworkers in pale background do not notice yet."
+    },
+    {
+      "number": 4,
+      "scene_title": "Product Hero",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Cinematic close-up product hero shot — the Chef Brother Ghost Pepper Devil Spicy noodle package — jet black matte packaging, bold white/red GHOST PEPPER text, Devil Spicy label, Chef Brother cartoon chef and chipmunk mascot logo top-left, fire/flame graphics, matching the product reference image exactly — placed on desk center-frame vertical 9:16. Deep black background behind it with dramatic Pixar studio lighting. Fire-red and deep orange rim lighting traces the bag edges, the packaging glows with its own internal dark warmth. The pale sad lunches visible to the side look like props from a different movie. This bag belongs to a different world. PRODUCT REFERENCE FRAME — establishes packaging color, fire graphics, and label details for all subsequent frames."
+    },
+    {
+      "number": 5,
+      "scene_title": "The Tear",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": true,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones around her neck — identical to her reference frame. Medium close 9:16 shot: both her hands grip the Chef Brother Ghost Pepper Devil Spicy noodle package — jet black matte packaging, bold white/red GHOST PEPPER text, Devil Spicy label, Chef Brother cartoon chef and chipmunk mascot logo top-left, fire/flame graphics, matching the product reference image exactly — and she tears it open. Pixar slow-motion: a small cloud of deep red-tinted spice dust and fire-gold particles escapes in a dramatic burst, catching the office light. Her expression is calm and expectant. In background, the nearest coworker looks up from his rice box and sniffs the air with confused curiosity. Her desk area glows with dark warm fire-orange lighting."
+    },
+    {
+      "number": 6,
+      "scene_title": "The Bowl",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Extreme close-up food hero shot — 9:16 vertical. A dark ceramic bowl filled with jet-black instant noodles, thick glossy sauce coating every strand with a deep red-black sheen. Steam curls upward in dramatic Pixar wisps — NOT white steam, but fire-tinted deep red-orange wisps matching the packaging flame graphics. Red chilli flakes scattered across the surface catch the light like glowing embers. Dark wood chopsticks rest across the rim. A corner of the Chef Brother Ghost Pepper packaging — jet black matte packaging, bold GHOST PEPPER text, fire/flame graphics, matching the product reference image exactly — visible at frame edge. The bowl looks like it was designed in the same dark intense world as the packaging. Pure appetite-driving product beauty shot."
+    },
+    {
+      "number": 7,
+      "scene_title": "The Lift",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones around her neck — identical to her reference frame. Extreme close-up 9:16: chopsticks lift a perfect tangle of jet-black noodles from the dark bowl, strands fall and separate in Pixar slow motion catching fire-orange light, fire-tinted red-orange steam rises in wisps. Her face is visible behind the noodles — calm anticipation, eyes focused, one loose strand of long dark hair falls forward over her cheek. The entire frame goes visually quiet for this beat — Pixar stillness before impact. Dark fire-warm lighting on her face and the noodles."
+    },
+    {
+      "number": 8,
+      "scene_title": "First Bite",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones around her neck — identical to her reference frame. Extreme close-up on her face, 9:16. She takes the first slurp. Her eyes close for exactly one second. A tiny private smile spreads across her lips — genuine, not performed. One perfect bead of sweat appears on her forehead. She slowly raises both hands and lifts the matte black over-ear headphones from around her neck up over her ears — deliberate, confident, a total power move. Volume up. Eyes open. Ready. Pixar micro-expression mastery. Fire-warm rim lighting on her skin."
+    },
+    {
+      "number": 9,
+      "scene_title": "The Drift",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones now fully over her ears — identical to her reference frame. Wide 9:16 shot: she eats calmly in the foreground center-frame. Her desk area is a dark fire-warm pocket of light — deep blacks, red-orange rim light, a visual island of intensity. From her bowl, a red-orange tinted steam cloud drifts outward slowly like a Pixar weather system — ember particles floating in the air. In the pale overlit office background, one coworker stands and stares at the drifting steam with increasing alarm. The contrast between her dark cool zone and the bright pale chaos zone is absolute."
+    },
+    {
+      "number": 10,
+      "scene_title": "First Casualty",
+      "characters_in_frame": [],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Close-up 9:16 shot: a male coworker in bright pale office lighting — round Pixar face, average Thai office worker, white dress shirt — takes a direct hit from the drifting spice cloud. His eyes go wide then immediately water in dramatic streams. Face turns an alarming shade of red. He lunges for a tissue box, knocks over his water bottle in the process — Pixar slow-motion: the bottle arcs off the desk in perfect physics, water unfurling in a graceful arc. He watches the bottle fall in slow motion, tear-streaked, completely lost. Close-up on his disbelief. Pale overlit bright office background. Everything about him is the opposite of her."
+    },
+    {
+      "number": 11,
+      "scene_title": "Second Hit",
+      "characters_in_frame": [],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Medium 9:16 shot: a female coworker across the aisle — bright pale office lighting, neat Thai office outfit, round Pixar features — catches a wave of spice cloud drifting from the dark fire zone. Her eyes snap wide. She gasps, stands abruptly from her chair — the chair rolls back into the aisle with a dramatic squeak. She grabs the nearest stack of printed reports and begins fanning her face with frantic Pixar physics. Papers scatter and launch into the air in slow arcs. Her expression: a perfectly animated mix of surprise, distress, and confusion. The pale office background behind her looks clinical and bright — completely unprepared for this."
+    },
+    {
+      "number": 12,
+      "scene_title": "Shockwave",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Wide overhead 9:16 shot looking down at the full office floor. She sits at the center, perfectly still, eating calmly. From her desk radiates a massive ring of fire-red and deep orange particle bursts — the packaging flame graphic brought to life at room scale. Deep blacks and fire-reds at the center around her, the wave of color and heat distortion spreading outward to the pale bright office. Coworkers react in concentric rings of chaos. She is the still eye of the storm."
+    },
+    {
+      "number": 13,
+      "scene_title": "Papers Everywhere",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Medium 9:16 shot: an office desk fan has activated from the ambient heat. Pixar physics — reports, sticky notes, paper airplanes launch into the air in gorgeous slow-arc trajectories. Her long flowy dark hair catches the breeze beautifully, strands streaming back from her face in slow motion, lit warmly by the fire-orange light of her desk zone. She does not look up from her bowl. One sheet of paper drifts past her face. She does not blink. Complete serenity inside the storm."
+    },
+    {
+      "number": 14,
+      "scene_title": "Arctic Response",
+      "characters_in_frame": [],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Wide 9:16 shot: the office AC unit on the ceiling activates in overdrive — dramatic Pixar exaggeration: white frost shoots visibly from all ceiling vents, white mist rolls dramatically across the floor tiles in slow waves. Two coworkers in the pale bright office wrap their blazers tight, one winds a scarf around their neck, their breath visible as white puffs in the sudden cold. One coworker holds an umbrella open indoors with complete seriousness. The office is a winter disaster. Cold white and pale blue tones throughout the background office. In the deep background, her desk zone remains untouched — warm dark fire-orange light glowing, a completely separate environment."
+    },
+    {
+      "number": 15,
+      "scene_title": "Full Meltdown",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Wide 9:16 shot: three coworkers in full Pixar breakdown visible in background — one crying dramatically with an ice pack on head, one lying face-down across desk, one trying to type wearing oversized oven mitts. The pale bright office is complete disarray. She is in the left foreground — her side of the frame glows with dark fire-warm light. She turns her head slowly, tilts one ear toward the chaos, and surveys the entire scene over the rim of her headphones. One long look. Her expression: completely blank. No reaction. She sees everything and feels nothing."
+    },
+    {
+      "number": 16,
+      "scene_title": "The Shrug",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Close-medium 9:16 shot: she turns back to face her bowl. A small elegant shoulder shrug — minimal movement, maximum attitude. Her long flowy dark hair falls perfectly back into place around her shoulder in Pixar slow motion, catching the fire-orange desk light. She picks up the chopsticks with one hand. With the other, she reaches to the headphone dial and turns the volume up one notch. Then she takes another deliberate deeply satisfying slurp of jet-black noodles. Fire-warm lighting on her face."
+    },
+    {
+      "number": 17,
+      "scene_title": "Broth Finish",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Wide 9:16 shot: the office is completely wrecked behind her — papers scattered across every surface, coworkers collapsed, frost lingering from the AC, chairs overturned. She is the only still point in the frame. She lifts the dark ceramic bowl with both hands and brings it to her lips, tilting it back. Eyes close. She drinks the last of the deep red-black broth in one smooth unbroken motion. Dark fire-warm glow on her face and the bowl. The chaos behind her is a distant irrelevant blur."
+    },
+    {
+      "number": 18,
+      "scene_title": "The Wipe",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Close medium 9:16 shot: she sets the empty bowl down gently and precisely. She lifts one finger to the corner of her mouth and wipes — a single clean gesture. With her other hand she smooths her long flowy dark hair back behind her ear in one effortless movement. Then both hands go to the keyboard. Eyes return to the screen. Back to work. The most powerful person in the room. Fire-warm lighting frames her perfectly. Her expression: complete and total satisfaction."
+    },
+    {
+      "number": 19,
+      "scene_title": "The Question",
+      "characters_in_frame": ["Her"],
+      "needs_product_ref": true,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Her maintaining exact appearance — fair light-yellow Thai skin tone, expressive almond eyes, long beautiful flowy dark hair silky and slightly wavy, fitted dark blazer over white tee, matte black over-ear headphones over her ears — identical to her reference frame. Medium 9:16 shot: a coworker's hand slides a small handwritten note across the desk toward her — Thai text reads อะไรน่ะ?? She does not look away from her screen. She reaches sideways, picks up the Chef Brother Ghost Pepper Devil Spicy noodle package — jet black matte packaging, bold white/red GHOST PEPPER text, Devil Spicy label, Chef Brother cartoon chef and chipmunk mascot logo top-left, fire/flame graphics, matching the product reference image exactly — and holds it up face-forward toward the coworker without turning her head. The bag glows in her dark fire-warm desk light. One eyebrow slightly raised. Her face says: this is all the answer you need."
+    },
+    {
+      "number": 20,
+      "scene_title": "Hero Shot",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. Clean product hero shot — 9:16 vertical center-frame. The Chef Brother Ghost Pepper Devil Spicy noodle package — jet black matte packaging, bold white/red GHOST PEPPER text, Devil Spicy label, Chef Brother cartoon chef and chipmunk mascot logo top-left, fire/flame graphics, matching the product reference image exactly — sits on a dark wooden desk surface. Dramatic Pixar studio lighting: deep black background, fire-red and orange rim lighting traces every edge of the packaging with intense glow, heat shimmer rises from the bag. The fire graphic on the packaging appears lit from within. Thai text overlay concept: แซ่บจนออฟฟิศแตก. No characters. Pure product CTA frame — appetite-driving, dark, intense, unforgettable."
+    }
+  ]
+}

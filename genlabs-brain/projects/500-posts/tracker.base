@@ -1,0 +1,55 @@
+{
+  "filters": [],
+  "order": [],
+  "schemaVersion": 1,
+  "view": {
+    "type": "table"
+  },
+  "columns": [
+    {
+      "id": "file",
+      "width": 180
+    },
+    {
+      "formula": "status",
+      "id": "status",
+      "width": 110
+    },
+    {
+      "formula": "category",
+      "id": "category",
+      "width": 110
+    },
+    {
+      "formula": "channel",
+      "id": "channel",
+      "width": 90
+    },
+    {
+      "formula": "scheduled_date",
+      "id": "scheduled_date",
+      "width": 120
+    },
+    {
+      "formula": "image_ready",
+      "id": "image_ready",
+      "width": 100
+    },
+    {
+      "formula": "hashtags_added",
+      "id": "hashtags_added",
+      "width": 120
+    },
+    {
+      "formula": "live_date",
+      "id": "live_date",
+      "width": 110
+    },
+    {
+      "formula": "notes",
+      "id": "notes",
+      "width": 200
+    }
+  ],
+  "formula": "file.folder = \"projects/500-posts\" AND file.extension = \"md\" AND file.name != \"README\""
+}

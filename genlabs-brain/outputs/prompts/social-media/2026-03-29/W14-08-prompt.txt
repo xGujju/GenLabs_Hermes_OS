@@ -1,0 +1,11 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A cinematic case study card composition in deep volumetric space. A massive frosted glassmorphic 3D volume floats center-frame, split into two refractive zones — left zone submerged in desaturated blue-gray volumetric fog showing a single collagen bottle sitting on a dim matte surface with scattered content papers and a stressed clock icon rendered as a sculpted 3D symbol, right zone blazing with intense #ff6a00 subsurface glow showing the same collagen bottle elevated on a glowing octagonal 3D podium surrounded by a cascading waterfall of 9 floating glassmorphic output cards fanning outward with kinetic depth. A luminous orange lightning energy divider cuts vertically through the center of the card with volumetric bloom bleeding onto both zones. Background: matte deep charcoal architectural void #0b0f1a dissolving to #05070d at frame edges.
+
+CRITICAL TEXT RULES — render these exact Thai strings, no rewrites:
+- TOP TITLE: "ลูกค้าขายคอลลาเจน ส่งงานไม่ทัน" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, physical 3D typographic presence, white #ffffff, upper frame in protected dark zone
+- LEFT LABEL: "ก่อนใช้ GenLabs" — medium weight white text, left zone upper corner
+- RIGHT LABEL: "หลังใช้ GenLabs" — medium weight white text with #ff6a00 glow halo, right zone upper corner
+- QUOTE BLOCK: "พอใช้ GenLabs ส่งได้ทุกวันเลย" — rendered inside a frosted glassmorphic quote card at bottom-center, crisp UI-grade Thai typography, white text on dark glass with orange left-border accent bar
+- BOTTOM CTA: "เริ่มต้น ฿99" — bold white text, bottom-center, floating in physical Z-space with subtle cast shadow
+
+STYLE: cinematic 3D case study card, volumetric before-after split, glassmorphic refractive panels, subsurface scattering through glass boundaries, path-traced shadow quality
+COLORS: #0b0f1a background, #05070d deep edges, #ff6a00 primary glow, #ff7a1a warm accent halo, #ffffff all text

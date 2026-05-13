@@ -1,0 +1,9 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A lookbook-style grid of 9 frosted glassmorphic 3D card volumes arranged in a 3x3 formation floating in gravityless void with Z-depth separation — each card slightly offset and rotated at different angles. Each card showcases a different tech gadget (phone case, charging cable, wireless earbuds, power bank, smart watch band, USB hub, phone stand, screen protector, laptop sleeve) rendered in a distinct GenLabs visual style — cinematic studio, pop art explosion, luxury lifestyle, minimal editorial, neon gradient, urban concrete. Products physically break out of each card plane extending through refractive glass boundaries. Camera: 24mm wide, f/8, deep focus capturing all 9 cards sharp. Radial volumetric spill from center-back (#ff6a00) — warm subsurface scattering bleeds through the dense glass grid, each card catching orange refractive light at its edges. Background: matte deep charcoal architectural void #0b0f1a dissolving to #05070d at frame perimeter. Physical 3D typography anchored in protected dark zones.
+
+CRITICAL TEXT RULES — render these exact Thai strings, no rewrites:
+- TOP TITLE: "ทุกชิ้น ทุกสไตล์" — massive ultra-sleek variable-weight white sans-serif Kanit Bold equivalent, upper-center, 3D typographic presence with cast micro-shadows
+- SUB LABEL: "เคสมือถือ สายชาร์จ หูฟัง — GenLabs ทำภาพได้หมด" — medium weight white, below title in dark zone
+- BOTTOM BADGE: "ครบทุก Category ในที่เดียว" — crisp Thai typography on frosted glassmorphic pill button, bottom-center, orange inner glow #ff6a00
+
+STYLE: Octane render, hyper-realistic 3D, physically based rendering, glassmorphic refractive volumes, stacked multi-plane focus, anti-aliased edge rendering
+COLORS: #0b0f1a primary background, #05070d deep void edges, #ff6a00 primary glow, #ff7a1a warm accent, #ffffff all text

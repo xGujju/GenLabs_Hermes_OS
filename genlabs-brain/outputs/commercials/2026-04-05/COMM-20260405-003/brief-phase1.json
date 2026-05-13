@@ -1,0 +1,144 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Grandpa's Kingdom",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Wide 9:16 vertical shot of a warm Thai living room at night. An elderly Thai man in his early 70s — slightly round build, warm brown weathered skin, short white hair, round wrinkled face — sleeps deeply in a large rattan armchair. He wears a white เสื้อกล้าม sleeveless undershirt, green-brown plaid shorts, and worn rubber slippers dangling off one foot. Thick reading glasses are pushed up on his forehead. His mouth is slightly open, head tilted back, deep in a satisfied snore. Beside the chair, a small worn wooden drawer unit glows faintly with warm amber light from within. The room is lit by a single overhead incandescent bulb and a small Thai spirit shelf lamp in the corner. Teak wood floors. Rattan furniture. A vintage electric fan oscillates slowly in the background. The scene radiates quiet domestic warmth and sacred routine. Cinematic depth of field, shallow focus on grandpa's face."
+    },
+    {
+      "number": 2,
+      "scene_title": "The Sacred Drawer",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Extreme close-up slow push into a small wooden drawer unit, 9:16 vertical frame. The drawer is slightly ajar, emitting a warm amber inner glow as if the contents are precious. Inside, the Karamucho bag sits centered like a relic — bold black matte plastic packaging, striking red and yellow Japanese-Thai typography reading กรามโจ and カラムチョ, a red chilli burst graphic on the lower right, a cartoon grandpa mascot on the bag surface, and a prominent Koikeya logo at top-center. The material is matte-finish plastic with soft specular highlights catching the ambient room light. A faint halo of warmth radiates around the bag. The wooden grain of the drawer is richly detailed. No characters present. Product hero detail shot, cinematic macro lighting, golden hour color temperature."
+    },
+    {
+      "number": 3,
+      "scene_title": "The Kid Appears",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. A Thai boy aged 5-7 peeks around the doorway corner into the living room. He has chubby cheeks, a round face, warm brown skin, bright wide dark eyes, and short black hair. He wears a cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, and bare feet. His chubby fingers grip the door frame. His eyes are locked onto something across the room with laser focus — then a tiny scheming grin spreads across his chubby cheeks. His dramatically expressive eyebrows arch upward with pure mischievous delight. Peek composition — only his face and one hand visible around the corner. 9:16 vertical frame, warm incandescent living room light from the left side casting a soft rim on his face. Shallow depth of field. The scene radiates pure scheming innocence."
+    },
+    {
+      "number": 4,
+      "scene_title": "The Plan",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Kid's POV perspective shot from the doorway, 9:16 vertical. The living room stretches ahead — on the left, grandpa deep asleep in his rattan chair, mouth open, snoring, glasses on forehead. On the right, the glowing wooden drawer unit with its amber inner light. The kid himself is barely visible — just the tips of his bare chubby toes at the bottom edge of frame, peering in. His eyes dart between grandpa and drawer. The visual story: look at grandpa (asleep), look at drawer (glowing), decision made. The toes begin to lift, weight shifting forward onto the ball of the foot. Cinematic suspense lighting. Teak floor in perfect focus between the two focal points."
+    },
+    {
+      "number": 5,
+      "scene_title": "Mission Tiptoe",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Extreme low angle 9:16 vertical shot — camera almost on the teak floor, looking up at the kid's bare feet in slow-motion tiptoe. Each chubby foot lifts with surgical precision, descending in total silence onto the warm wooden floor, one tile at a time. In the blurred background, grandpa's worn rubber slippers are parked beside the rattan chair legs. The kid's feet are center frame, each toe splayed and deliberate. The teak floor catches warm incandescent light. Cinematic ridiculousness — an operation of utmost gravity conducted by feet belonging to a six-year-old. Extreme depth of field, floor-level perspective, slow-motion freeze quality."
+    },
+    {
+      "number": 6,
+      "scene_title": "The Hand Reaches In",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Extreme close-up 9:16 vertical — a tiny chubby hand hovers millimeters above the Karamucho bag inside the open drawer. The hand trembles faintly with restrained excitement. The Karamucho bag: bold black matte packaging, red and yellow Japanese-Thai typography, chilli burst graphic, cartoon mascot, Koikeya logo. The bag crinkles slightly as the fingers brush it — plastic material renders perfectly. The kid FREEZES. In the soft background, the blurred silhouette of grandpa in his chair rises and falls with a deep snore. The kid's hand holds completely still. One beat. Then a tiny exhale visible in the kid's slightly parted lips at frame edge. Cinematic tension. Warm amber drawer light. Macro photography render quality."
+    },
+    {
+      "number": 7,
+      "scene_title": "Chip Secured",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. The kid stands at the window holding a single Karamucho chip aloft toward the moonlight streaming through sheer white curtains. 9:16 vertical, the kid centered and triumphant, arm extended upward. The single ridged chip is backlit by cool blue moonlight — photorealistic surface texture in stunning detail: golden ridged potato surface, glistening uneven chilli powder coating in deep red-orange, tiny crystalline spice flakes catching the light, translucent edges where oil has penetrated. The chip glows like a trophy. The kid's face is pure triumph — scheming innocence transformed into victorious satisfaction, chubby cheeks lifted in the biggest grin, dark eyes sparkling. Cinematic backlit composition, cool blue moonlight vs warm amber room ambient, hero-moment framing."
+    },
+    {
+      "number": 8,
+      "scene_title": "First Bite Decision",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Tight close-up on the kid's face, 9:16 vertical. He holds the chip at chin level, mouth fully open, ready to bite. His eyes are wide with pure confidence and absolute zero awareness of what is about to happen. Chubby cheeks puffed slightly in anticipation. The chip is in crisp focus at frame bottom — ridged golden surface, chilli coating visible. The kid's face in soft focus above — bright, joyful, completely innocent of the consequences. This is the last peaceful moment. Warm incandescent room light illuminates his skin with a golden glow. Shallow depth of field. The expression reads: zero fear, maximum hubris."
+    },
+    {
+      "number": 9,
+      "scene_title": "Contact",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Extreme close-up macro 9:16 vertical on the kid's mouth — the Karamucho chip has just made contact with the tip of his tongue. One frame of absolute stillness. The chip surface, the tongue surface, everything frozen at the moment of impact. Ridged chilli-coated chip surface against pink tongue — photorealistic texture detail at 8K. The chilli powder is already dissolving. The kid's eyes are still open, still calm, still confident. Then — in the same frame — the pupils begin to widen, just barely. The first signal. A hairline crack in the composure. Ultra macro render quality, warm backlit from behind the mouth, clinical focus on the contact point."
+    },
+    {
+      "number": 10,
+      "scene_title": "The Awakening",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Close-up on kid's face, 9:16 vertical — the heat is registering. Eyebrows shoot upward in a single explosive movement. Pupils dilate massively against warm brown irises. The faintest blush spreads across both chubby cheeks — just the ghost of pink, barely noticeable. Lips pressed together, jaw working slowly as the chilli coating activates on the tongue. This is the calm before the storm — the face of someone who just realized they made a strategic miscalculation. One tear, tiny and single, forming in the inner corner of the left eye. Expression reads: dawning horror dressed as composure. Warm incandescent light. Soft shadow under the chin. Absolutely photorealistic skin detail, pore-level render."
+    },
+    {
+      "number": 11,
+      "scene_title": "First Wave",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. 9:16 vertical medium shot — the first spice wave hits. The kid's head snaps back slightly, neck tensed, both chubby hands fly up to press against cheeks simultaneously. Eyes are fully watering — two fat tears race down each cheek catching the light. Mouth forms a perfect silent capital O, lips rounded. The background begins to shimmer — a heat distortion haze radiating from the kid's body in visible waves, bending the teak floor and furniture behind him into a liquid blur. The room temperature has visibly changed. His cartoon t-shirt ripples from an invisible force. The expression is pure physical betrayal — not sad, just utterly overwhelmed. Warm room light now feels aggressive. High-speed freeze quality, every hair in motion."
+    },
+    {
+      "number": 12,
+      "scene_title": "The Steam",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. 9:16 vertical medium close-up — CGI steam wisps rise from both ears in thick white curling plumes, catching the incandescent room light. The heat shimmer is now a visible aura, distorting the air around the kid's entire head. His short black hair begins frizzing outward in all directions, individual hairs standing on end with static-electric intensity. Cheeks now fully flushed red-pink. The expression: pure betrayal mixed with the dawning realization that this cannot be stopped. Still chewing. Has not stopped chewing despite everything. Eyes are fully watering, mascara-run tracks of moisture down both cheeks. The steam ears are perfectly rendered — volumetric fluid simulation, not cartoon — realistic steam physics against warm room light. Cinematic color grade shifts cooler around him."
+    },
+    {
+      "number": 13,
+      "scene_title": "Full Eruption",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Wide 9:16 vertical explosion shot — the kid is at the absolute center of a massive CGI spice detonation. Enormous red and deep orange particle bursts radiate outward from his body in all directions — volumetric spice cloud physics, millions of chilli particles scattering. The teak floor beneath his bare feet has cracked in a starburst pattern. Living room furniture blasts backward from the shockwave — the rattan side table overturns, a cup flies, framed photos on the wall tilt violently. The ceiling fan above spins wildly out of control. The kid's hair is now fully standing straight up like a lightning-struck character, arms flung wide, tiny body levitating just centimeters off the cracked floor. The room has turned orange-red from the particle light. Photorealistic particle simulation, room-scale destruction, cinematic wide lens distortion."
+    },
+    {
+      "number": 14,
+      "scene_title": "The Meltdown",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Extreme close-up 9:16 vertical on the kid's face — full meltdown peak. Tears stream freely down both cheeks in thick rivers, each tear rendered in perfect photorealistic fluid simulation catching warm light. Nose running. Cheeks tomato-red with a deep crimson flush spreading to the ears. Hair fully standing on end, every strand in sharp focus. The chubby cheeks are puffed out to maximum capacity. But the jaw is STILL MOVING — he is still chewing, cannot stop, refuses to stop. The eyes are simultaneously agonized and addicted. This face reads: this is terrible, I cannot stop, I will do it again. Thick steam rises from the top of the frame. Individual sweat beads on forehead, rendered at pore level. Maximum Thai commercial exaggeration in photorealistic form."
+    },
+    {
+      "number": 15,
+      "scene_title": "The Shockwave Hits",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white เสื้อกล้าม sleeveless undershirt, green-brown plaid shorts, worn rubber slippers, thick reading glasses pushed up on forehead — identical to their reference frame. Cut to grandpa across the room — 9:16 vertical medium shot. He is still in his rattan chair, still deep in sleep. But the shockwave has just reached him. His reading glasses rattle visibly on his forehead, frame shaking. His snore produces a single sharp hiccup, breaking the rhythm. His whole body shudders slightly from the vibration. One eye — just one — opens with extreme slowness. A single half-opened eye, amber light catching the iris, looking straight at camera. The rest of his face is completely slack, still 98% asleep. The room behind him is still disturbed — orange particle haze visible in the air. The contrast is everything: total chaos source offscreen, total stillness in this chair. Cinematic framing, shallow depth of field on the one open eye."
+    },
+    {
+      "number": 16,
+      "scene_title": "Grandpa Sees Everything",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white เสื้อกล้าม sleeveless undershirt, green-brown plaid shorts, worn rubber slippers, thick reading glasses pushed up on forehead — identical to their reference frame. Close-up on grandpa's face, 9:16 vertical — now both eyes are half-open, scanning the room with the slow deliberate gaze of a man who has seen everything and is surprised by nothing. His eyes move in three stages, visible in the expression: looks at the kid (steaming, red-faced, frozen in horror) → looks at the open drawer (evidence of the crime) → looks back at the kid. The full crime scene has been read and processed in under three seconds. His expression is the definition of deadpan: no anger, no shock, no sympathy — just complete understanding and utter lack of urgency. One eyebrow barely rises, 2 millimeters. That is his entire reaction to the situation. Warm incandescent light. Ultra-detailed skin rendering, every wrinkle a story."
+    },
+    {
+      "number": 17,
+      "scene_title": "The Walk of Unbothered",
+      "characters_in_frame": ["Grandpa", "Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white เสื้อกล้าม sleeveless undershirt, green-brown plaid shorts, worn rubber slippers, thick reading glasses pushed up on forehead — identical to their reference frame. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. Wide 9:16 vertical — grandpa shuffles across the room in absolute zero urgency. His rubber slippers drag on the teak floor with each step, the kind of shuffle that takes thirty years to perfect. The kid stands to one side — hair still standing up, face still red, steam still faintly rising from ears, watching grandpa approach with wide horrified eyes. Grandpa does not look at the kid. Does not acknowledge the chaos. Reaches past him toward the drawer with one weathered hand, expression completely neutral. The contrast between grandpa's total calm and the kid's still-steaming devastation is the entire joke. Warm room light restored. Cinematic medium shot, both characters in frame."
+    },
+    {
+      "number": 18,
+      "scene_title": "One Chip, No Drama",
+      "characters_in_frame": ["Grandpa", "Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white เสื้อกล้าม sleeveless undershirt, green-brown plaid shorts, worn rubber slippers, thick reading glasses pushed up on forehead — identical to their reference frame. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. 9:16 vertical — grandpa holds the Karamucho bag in one hand, the bold black packaging clearly visible with red/yellow typography and chilli burst graphic. He reaches in, removes one single chip, and places it in his mouth in one unhurried motion. He chews. He shrugs — the most minimal shrug in human history, barely a shoulder movement. He tucks the bag under his arm and turns to shuffle back toward his chair. The kid stands frozen in the background, jaw dropped open in absolute disbelief. Zero steam now — the awe has replaced the heat. The kid's face reads: that is the most impressive thing I have ever seen. Cinematic warm light, Karamucho bag product in sharp focus."
+    },
+    {
+      "number": 19,
+      "scene_title": "The Stare",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. with Kid maintaining exact appearance — round face, warm brown skin, bright wide dark eyes, short black hair, cartoon graphic t-shirt with bold primary colors, elastic-waist navy shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their reference frame. 9:16 vertical — the kid sits cross-legged on the teak floor, face still slightly flushed, hair slowly settling back down. He watches grandpa disappear around the corner, the faint squeak of rubber slippers fading. He looks at his own empty hand where the chip was. He looks slowly toward the wooden drawer unit in the corner — still faintly glowing. A long beat of silence. Then — from the corner of his mouth — the tiniest beginning of a grin returns. The scheming eyebrows lower again into that familiar arch. His chubby fingers start to flex. The living room is quiet, warm, undisturbed. The decision is already forming. Warm incandescent light. Shallow depth of field on his face, drawer softly glowing in background bokeh. The grin is the closing joke."
+    },
+    {
+      "number": 20,
+      "scene_title": "Product Hero Shot",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Clean 9:16 vertical product hero shot — the Karamucho bag centered on the wooden drawer unit. Warm Thai home atmosphere: incandescent amber light from below and side, teak wood surface, soft bokeh background of the living room. The bag is perfectly lit with professional product photography lighting: bold black matte packaging, vivid red and yellow Japanese-Thai typography reading กรามโจ and カラムチョ prominently, a fiery red chilli burst graphic on the lower right, the cartoon grandpa mascot rendered in detail, Koikeya logo top-center crisp and legible, 88g weight marking bottom-left. The matte-finish plastic surface catches specular highlights along the edges. A few loose ridged chips are scattered artfully in front of the bag — golden surface, glistening chilli coating, photorealistic texture at macro detail. Thai text overlay centered below bag: เผ็ดเต็มๆ มันส์เต็มรส in bold warm-white typography. Karamucho logo treatment below. No characters. Pure product desire. Cinematic food photography render quality."
+    }
+  ]
+}

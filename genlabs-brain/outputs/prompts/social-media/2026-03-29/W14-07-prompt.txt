@@ -1,0 +1,10 @@
+Hyper-realistic cinematic 3D commercial render, Octane render quality. Dramatic split-screen composition divided by an explosive 3D lightning bolt energy divider cutting vertically through center — blinding volumetric orange-white emission (#ff6a00 core, #ffffff edge). LEFT HALF: a hazy warm-toned environment (#f5e6d0 atmosphere) submerged in thick volumetric fog — an amateur phone photo of skincare bottles (serum, moisturizer, toner) sitting on a plain kitchen table, flat lighting, shadows harsh, background cluttered. The scene radiates dullness — matte gray overtone, desaturated, no depth. RIGHT HALF: the same skincare products transformed into ultra-premium 3D commercial imagery on deep #0b0f1a void — amber glass dropper bottle with subsurface scattering warm internal glow, opaque ceramic matte jar with soft diffuse highlight, arranged on a glowing octagonal podium with #ff6a00 orange rim glow. Cinematic Octane rim lighting creates hot orange edge separation against the dark void. Cascading glassmorphic output shards float behind the products showing multiple style variations. Camera: 85mm equivalent, f/2.0, shallow depth of field on each side.
+
+CRITICAL TEXT RULES — render these exact Thai strings, no rewrites:
+- LEFT LABEL: "ก่อน" — large bold white text with dark drop shadow, center-left, physically floating in Z-space above the hazy scene
+- RIGHT LABEL: "หลัง" — large bold white text, center-right, 3D typographic presence with micro-shadow on dark surface below
+- TOP TITLE: "ถ่ายเอง vs GenLabs" — ultra-sleek variable-weight white sans-serif, top-center protected dark zone
+- BOTTOM CTA: "เปลี่ยนภาพธรรมดา เป็นภาพระดับ Premium" — crisp UI-grade Thai typography, bottom-center, frosted glass badge
+
+STYLE: Octane render, Split Lightning Before-After, cinematic depth, physically based rendering, volumetric fog, subsurface scattering, anti-aliased edge rendering
+COLORS: Left #f5e6d0 warm haze, Right #0b0f1a premium void, Divider #ff6a00 lightning core, #ff7a1a accent bleed, #ffffff all text

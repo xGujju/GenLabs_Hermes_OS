@@ -1,0 +1,11 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A testimonial card composition floating in deep volumetric space against a matte deep charcoal architectural void #0b0f1a. Center: a frosted glassmorphic 3D testimonial card volume with internal warm orange refraction #ff6a00, luminous edge glow, angled at 5 degrees with physical depth and subsurface scattering. On the card face: a hyper-realistic skincare cream jar with opaque ceramic matte surface and soft diffuse highlight, physically breaking out of the card plane. Left side of card: a before-after split — left half shows a dim, desaturated single product photo (flat, amateur lighting), right half shows a cascading array of 5 glowing 3D output thumbnails fanning outward with kinetic depth. Above the card: a floating holographic avatar silhouette badge — solo seller icon rendered as a sculpted 3D glass volume, not flat SVG. Below the card: a frosted glassmorphic slab with physical thickness catching orange rim reflections.
+
+CRITICAL TEXT RULES — render these exact Thai strings:
+TOP TITLE: "รีวิวจากผู้ใช้จริง" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, white #ffffff, physical 3D typographic presence, upper frame protected dark zone
+CARD QUOTE: "ก่อนใช้ GenLabs ถ่ายรูปครีมทีนึง จ้างช่างหมดเป็นพัน ตอนนี้ได้ภาพพร้อมโพสต์ภายในไม่กี่นาที" — crisp UI-grade Thai typography, white #ffffff, centered on card face, 3 lines max
+BOTTOM LABEL: "เจ้าของแบรนด์สกินแคร์" — smaller weight, white, on the frosted slab below
+BOTTOM CTA: "ลองเลยวันนี้ — เริ่มต้น ฿99" — bold white, bottom frame
+
+STYLE: Octane render quality, cinematic depth with spatial Z-axis layering, glassmorphic testimonial card, physically based rendering
+COLORS: #0b0f1a background, #05070d edges, #ff6a00 rim glow and subsurface bloom, #ff7a1a warm accent halo, #ffffff all text
+Reserve clean top-center logo area — do not render GenLabs logo in image.

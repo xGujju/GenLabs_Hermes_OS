@@ -1,0 +1,9 @@
+Hyper-realistic cinematic 3D commercial render, Octane render quality, Unreal Engine 5 precision. A single elegant table lamp photograph rests on a glowing octagonal 3D podium at center-left, anchored in deep volumetric space (#0b0f1a). From the lamp photo, an explosive radial cascade of 50+ frosted glassmorphic 3D output cards fans outward in a dramatic volumetric arc filling the right two-thirds of the frame — each card a different advertising style (lifestyle, studio, luxury, pop art, minimal, cinematic) showing the same lamp transformed. Cards recede into infinite depth with stacked focus on the nearest 8 cards and progressive depth-of-field blur on the rest. Kinetic motion blur on outermost cards suggests explosive momentum. Volumetric warm orange bloom (#ff6a00) emanates from the blast point where lamp meets output cascade, subsurface scattering bleeding through each glassmorphic card layer, dissolving into #05070d at frame edges. Physical 3D typography floats in protected dark zone upper frame.
+
+CRITICAL TEXT RULES — render these exact Thai strings, no rewrites:
+- TOP TITLE: "1 รูป → 50+ แบบ" — massive 3D-extruded white typography, upper-center, physical letterforms cast micro-shadows
+- SUB TITLE: "รูปโคมไฟ 1 รูป → ภาพโฆษณาพร้อมใช้กว่า 50 แบบ" — medium weight white sans-serif, below title
+- BOTTOM CTA: "ทำคนเดียวได้ ไม่ต้องจ้างทีม" — crisp UI-grade Thai typography, bottom-center, frosted glass pill badge
+
+STYLE: Octane render, cinematic depth with spatial Z-axis layering, physically based rendering, anti-aliased edge rendering, glassmorphic refractive volumes
+COLORS: #0b0f1a background, #05070d void edges, #ff6a00 primary glow, #ff7a1a warm accent halo, #ffffff text

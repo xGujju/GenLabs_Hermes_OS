@@ -1,0 +1,34 @@
+{
+  "filters": {
+    "and": [
+      {
+        "operator": "startsWith",
+        "field": "file.path",
+        "value": "intelligence/"
+      },
+      {
+        "operator": "doesNotEndWith",
+        "field": "file.name",
+        "value": ".base"
+      },
+      {
+        "operator": "doesNotStartWith",
+        "field": "file.name",
+        "value": "_"
+      }
+    ]
+  },
+  "views": [
+    {
+      "type": "table",
+      "name": "All Intelligence",
+      "columns": [
+        { "field": "file.name", "label": "Note" },
+        { "field": "file.folder", "label": "Folder" },
+        { "field": "type", "label": "Type" },
+        { "field": "status", "label": "Status" },
+        { "field": "date", "label": "Date" }
+      ]
+    }
+  ]
+}

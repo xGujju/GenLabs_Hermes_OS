@@ -1,0 +1,124 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Designer Arrives Confident",
+      "needs_character_ref": false,
+      "prompt": "Pixar 3D animation style, polished CGI with expressive characters and warm cinematic lighting. A cheerful Thai office environment in the morning — golden sunlight streaming through large windows, clean modern desk with a single iMac-style computer screen. On screen: a vibrant green-and-gold seaweed snack package product photo, perfectly centered. The desk is tidy. A single coffee cup steams gently. The mood is optimistic, fresh, and full of possibility. No character visible yet — this is the establishing hero shot of the workspace before the chaos begins. Warm cream and sage green color palette. Shallow depth of field with soft bokeh on background office plants. 9:16 vertical format."
+    },
+    {
+      "number": 2,
+      "scene_title": "Boss Gives The Brief",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with expressive characters and cinematic lighting. Maintaining the same character design, face, hair, and clothing from the reference image. The designer sits at his desk — round face, big expressive eyes, stocky build, plain T-shirt with a lanyard — looking up with an open confident expression. Behind him, a friendly round-faced Thai boss in a button-down shirt leans in with an enormous warm smile, pointing at the seaweed snack product photo on the screen. The boss's gesture is casual and breezy. The designer mirrors the confidence with a large enthusiastic thumbs up. Morning light fills the frame. The energy is relaxed and optimistic — the last moment of peace before the storm. 9:16 vertical format."
+    },
+    {
+      "number": 3,
+      "scene_title": "First Resize Begins",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with expressive characters and warm office lighting. Maintaining the same character design, face, hair, and clothing from the reference image. The designer sits forward at his desk, sleeves rolled up, fingers on keyboard, eyes focused and determined. The computer screen shows a design interface with the seaweed snack image being cropped and resized — an Instagram square format selected, progress bar filling. The designer's expression is focused and business-like. The office is still tidy, still daylit. One additional coffee cup has appeared next to the first. Clock on the wall reads 2pm. The mood is still controlled and professional — the task seems manageable. 9:16 vertical format."
+    },
+    {
+      "number": 4,
+      "scene_title": "IG Done, TikTok Breaks",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with expressive characters and softening afternoon lighting. Maintaining the same character design, face, hair, and clothing from the reference image. The designer stares at his screen in mild confusion — eyebrow raised, head tilted. The computer screen shows the Instagram version marked with a green checkmark on the left, but the TikTok 9:16 crop on the right shows the seaweed snack product cut off awkwardly at the edges, with a large red X pulsing. The designer's expression is the early stage of annoyance — not panic yet, just the first tiny crack in composure. One hand rests on the mouse, the other is scratching his head lightly. The clock reads 4pm. The light has shifted slightly warmer. 9:16 vertical format."
+    },
+    {
+      "number": 5,
+      "scene_title": "Clock Spins Faster",
+      "needs_character_ref": false,
+      "prompt": "Pixar 3D animation style, polished CGI with cinematic time-lapse lighting. A dramatic overhead view of the designer's desk from above — no character visible, just the workspace. The desk has accumulated two empty coffee cups, a crumpled sticky note, and a half-eaten snack. The computer screen glows intensely. A large wall clock is shown in extreme close-up, its hands spinning in an exaggerated circular blur — the signature Pixar time-lapse device. The lighting transitions from warm afternoon gold to cool blue-grey evening as the clock spins. The mood shifts from productive to ominous. The tidy desk is becoming slightly messier with each passing hour. 9:16 vertical format."
+    },
+    {
+      "number": 6,
+      "scene_title": "TikTok Fixed, Facebook Wrong",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with evening office lighting, overhead fluorescents now dominant. Maintaining the same character design, face, hair, and clothing from the reference image. The designer's hair is slightly more disheveled than before — a few strands out of place. His tie is loosened. He leans close to the screen, squinting. The computer shows TikTok version now marked with a green checkmark, but the Facebook feed preview shows the seaweed snack product image stretched horizontally, distorted and wrong, flashing a red X. The designer's left eye has developed a barely-visible twitch — subtle at this stage. Three coffee cups now on desk, one tipped slightly. Clock reads 7pm. 9:16 vertical format."
+    },
+    {
+      "number": 7,
+      "scene_title": "Tabs Multiply Endlessly",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with harsh fluorescent night lighting. Maintaining the same character design, face, hair, and clothing from the reference image. Wide shot showing the designer surrounded by chaos — the computer screen is packed with browser tabs, an absurd number extending beyond what's visible, each one a different platform resize window. Sticky notes cover the monitor edges. The designer holds his head in both hands, elbows on the desk, eyes wide and slightly unfocused. His hair is now visibly disheveled, collar crumpled. The desk is strewn with empty cups, crumpled paper, and the seaweed snack package (the actual snack, half-eaten out of stress). Harsh cool office fluorescents. Clock reads 10pm. 9:16 vertical format."
+    },
+    {
+      "number": 8,
+      "scene_title": "Facebook Fixed, Lazada Breaks",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with late-night blue office lighting. Maintaining the same character design, face, hair, and clothing from the reference image. Close-up on the designer's face — eyes wide, left eye twitching more visibly now in a rapid comedic flutter. His expression shows the dawning horror of an infinite loop. On the computer screen behind him, Facebook shows a green checkmark but the Lazada product listing preview shows the seaweed pack image squished into a tiny wrong-ratio thumbnail with a red X. A new error popup has appeared: 'Wrong dimensions detected.' The designer's mouth hangs slightly open. Sweat droplets appear on his forehead in Pixar exaggerated style. 9:16 vertical format."
+    },
+    {
+      "number": 9,
+      "scene_title": "3AM Office Chaos Peak",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with 3AM deep blue darkness, only the monitor glow illuminating the scene. Maintaining the same character design, face, hair, and clothing from the reference image. The ultimate chaos shot — the designer sits surrounded by total desk devastation: 5 empty coffee cups stacked in a precarious tower, pizza box, 47 browser tabs visible on screen, sticky notes covering every surface, crumpled papers on the floor. The designer's hair is completely wild, shirt rumpled, lanyard twisted. His left eye twitches rapidly, his right eye is developing a sympathetic twitch. His expression is thousand-yard-stare exhaustion mixed with manic determination. The screen cycles through cascading red X error messages across platform thumbnails. Cold blue night light. 9:16 vertical format."
+    },
+    {
+      "number": 10,
+      "scene_title": "Sticky Notes Tower Falls",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with dramatic low blue lighting and a single spotlight effect. Maintaining the same character design, face, hair, and clothing from the reference image. Action shot — a towering stack of colorful sticky notes, impossibly tall and wobbling, begins to collapse directly onto the designer's head. The designer looks up in slow-motion horror, eyes going wide, arms starting to rise in a futile defensive gesture. The sticky notes are mid-cascade, caught in an exaggerated Pixar physics moment — each note visible, each with a different platform name scrawled on it (IG, TikTok, FB, Lazada, LINE, Shopee, and more). The seaweed snack product photo is visible on screen in the background, mocking him. 9:16 vertical format."
+    },
+    {
+      "number": 11,
+      "scene_title": "The Silent Pixar Scream",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with dramatic high-contrast theatrical lighting — single spotlight on the designer, everything else dark. Maintaining the same character design, face, hair, and clothing from the reference image. The iconic silent scream moment — the designer's mouth is wide open in a perfect O, chin dropped to maximum Pixar expression range, eyes scrunched tight, arms slightly raised, every facial muscle committed to the scream. Sticky notes are frozen mid-cascade around him like a confetti explosion. The expression is pure comedic catharsis — the exact moment a person breaks. Freeze-frame energy. No motion, pure expression. This is the visual peak of the commercial. Dramatic rim lighting. 9:16 vertical format."
+    },
+    {
+      "number": 12,
+      "scene_title": "Boss Returns Smiling",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with contrast between chaos and cheerful obliviousness. Maintaining the same character design, face, hair, and clothing from the reference image. Split composition — on the left, the designer sits completely surrounded by chaos, sticky notes still in his hair, eye still twitching, posture defeated. On the right of frame, the boss has just walked back in through the office door with the exact same warm enormous smile as the opening scene — entirely unchanged, radiantly oblivious to the destruction. The boss's body language is relaxed and casual. The contrast between the two characters is the entire visual joke. Bright corridor light silhouettes the boss. 9:16 vertical format."
+    },
+    {
+      "number": 13,
+      "scene_title": "GenLabs Logo Swoops In",
+      "needs_character_ref": false,
+      "prompt": "Pixar 3D animation style, polished CGI with a dramatic lighting shift from chaos blue to clean white hope. The designer's chaotic desk from a medium distance shot — no character face visible, focus on the screen. The GenLabs logo appears on the computer monitor in a sweeping arc of clean white light, cutting through the clutter of error messages and red X icons like a spotlight. The logo pulses once with a soft warm glow. The surrounding chaos (sticky notes, coffee cups, error tabs) seems to pause — a brief moment of stillness. The screen transitions from the overwhelmed mess of browser tabs to a single clean upload interface. The mood shifts from panic to possibility. 9:16 vertical format."
+    },
+    {
+      "number": 14,
+      "scene_title": "Product Photo Uploaded",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with clean hopeful lighting replacing the harsh fluorescent chaos. Maintaining the same character design, face, hair, and clothing from the reference image. Close-up on the designer's hands and screen — his hands are steady now, one finger hovering over the mouse button with focus and tentative hope. The GenLabs interface on screen shows the seaweed snack product photo perfectly centered in an upload zone, clean and simple — none of the tab chaos from before. The designer's face in background is visible but blurred — expression cautious and curious, one eye still slightly twitching from residual stress. The interface is clean, minimal, welcoming. 9:16 vertical format."
+    },
+    {
+      "number": 15,
+      "scene_title": "One Click Moment",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with warm triumphant lighting beginning to bloom. Maintaining the same character design, face, hair, and clothing from the reference image. The decisive click moment — extreme close-up on the designer's index finger pressing the mouse button, rendered with satisfying tactile weight. A ripple of clean white light radiates from the click point across the screen. The seaweed snack product photo on screen is surrounded by a loading circle that completes instantly in a single smooth sweep. The designer's face in soft background focus shows wide eyes and held breath — the moment of maximum anticipation. The button press feels weighty and cinematic. 9:16 vertical format."
+    },
+    {
+      "number": 16,
+      "scene_title": "Platform Thumbnails Pop",
+      "needs_character_ref": false,
+      "prompt": "Pixar 3D animation style, polished CGI with burst of warm golden light and satisfying motion energy. The computer screen fills the entire frame — no character visible. Platform thumbnail versions of the seaweed snack product pop into existence one by one in a satisfying sequence: Instagram square (pop!), TikTok vertical (pop!), Facebook banner (pop!), Lazada product thumbnail (pop!) — each materializing with a small burst of light and a clean subtle bounce. All perfectly sized, all correctly formatted, all showing the seaweed snack beautifully styled. The thumbnails arrange themselves in a clean grid layout. Each appears with a green checkmark that settles into place. The screen radiates warmth and completion. 9:16 vertical format."
+    },
+    {
+      "number": 17,
+      "scene_title": "Designer Sees The Result",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with warm dawn-like golden light now filling the office — a complete lighting transformation from the cold chaos of 3AM. Maintaining the same character design, face, hair, and clothing from the reference image. The designer stares at the screen with slow dawning disbelief. His eyes are wide, mouth slightly open. One hand reaches up to touch his own face as if checking he's awake. The screen behind him glows with the perfectly arranged platform thumbnails — all green checkmarks. The eye twitching has stopped. The chaos of the desk is still visible but the designer's focus is entirely on the miracle on screen. His expression is the Pixar moment before tears. 9:16 vertical format."
+    },
+    {
+      "number": 18,
+      "scene_title": "Happy Tears Flow",
+      "needs_character_ref": true,
+      "prompt": "Pixar 3D animation style, polished CGI with warm soft golden lighting and emotional warmth saturating the frame. Maintaining the same character design, face, hair, and clothing from the reference image. The designer cries happy tears — Pixar-style exaggerated streams of tears flowing freely down his round cheeks, but his face shows pure joy and relief. His smile is enormous, eyes crinkled, cheeks raised. One hand is pressed over his heart. The computer screen behind him shows all platform thumbnails complete, green checkmarks everywhere, the seaweed product looking beautiful across every format. The surrounding chaos (sticky notes, coffee cups) is still present but it no longer matters. The mood is pure cathartic relief. 9:16 vertical format."
+    },
+    {
+      "number": 19,
+      "scene_title": "Peer Frame — Others Use It",
+      "needs_character_ref": false,
+      "prompt": "Pixar 3D animation style, polished CGI with warm confident lighting. A clean split-panel composition showing three small vignette scenes side by side — three different Thai in-house designers or brand owners at their own desks, each one calm and smiling at their screens, all showing the same GenLabs interface with completed platform thumbnails. Each character is stylistically different (different hair, different office environment) but all share the same expression of calm productive satisfaction. Above the three panels, a warm typographic overlay in Thai. The overall mood communicates that this calm, effortless workflow is already the new normal for designers like them. Professional, warm, peer-social-proof energy. 9:16 vertical format."
+    },
+    {
+      "number": 20,
+      "scene_title": "Product Hero End Card",
+      "needs_character_ref": false,
+      "prompt": "Pixar 3D animation style, polished CGI product hero shot with clean white background and premium lighting. No character. The seaweed snack product package floats centered on a pure white background, beautifully lit with soft three-point studio lighting that brings out the green and gold packaging details. Surrounding the product in a clean orbital arrangement: four platform thumbnails (Instagram, TikTok, Facebook, Lazada) each showing the perfectly sized and styled product image, connected to the hero product by thin elegant lines. The GenLabs logo is positioned at the top center of the frame in clean black. The composition is clean, premium, and leaves generous safe-zone space at top and bottom for text overlay. This is the final end card — a product showcase with clear platform proof. 9:16 vertical format."
+    }
+  ]
+}

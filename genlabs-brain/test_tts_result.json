@@ -1,0 +1,74 @@
+{
+  "audio": {
+    "url": "https://v3b.fal.media/files/b/0a9467fe/CxCr_sff6pCwNu8CUXkPX_output.mp3",
+    "content_type": "audio/mpeg",
+    "file_name": "output.mp3",
+    "file_size": 22614
+  },
+  "timestamps": [
+    {
+      "characters": [],
+      "character_start_times_seconds": [],
+      "character_end_times_seconds": []
+    },
+    {
+      "characters": [
+        "H",
+        "e",
+        "l",
+        "l",
+        "o",
+        " ",
+        "t",
+        "e",
+        "s",
+        "t",
+        " ",
+        "s",
+        "y",
+        "s",
+        "t",
+        "e",
+        "m"
+      ],
+      "character_start_times_seconds": [
+        0.0,
+        0.048,
+        0.096,
+        0.144,
+        0.192,
+        0.24,
+        0.336,
+        0.432,
+        0.528,
+        0.624,
+        0.72,
+        0.8,
+        0.88,
+        0.96,
+        1.04,
+        1.12,
+        1.2
+      ],
+      "character_end_times_seconds": [
+        0.048,
+        0.096,
+        0.144,
+        0.192,
+        0.24,
+        0.336,
+        0.432,
+        0.528,
+        0.624,
+        0.72,
+        0.8,
+        0.88,
+        0.96,
+        1.04,
+        1.12,
+        1.2,
+        1.36
+      ]
+    }
+  ]
+}

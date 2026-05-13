@@ -1,0 +1,29 @@
+{
+  "filters": {
+    "and": [
+      {
+        "operator": "startsWith",
+        "field": "file.path",
+        "value": "sources/"
+      },
+      {
+        "operator": "doesNotEndWith",
+        "field": "file.name",
+        "value": ".base"
+      }
+    ]
+  },
+  "views": [
+    {
+      "type": "table",
+      "name": "All Sources",
+      "columns": [
+        { "field": "file.name", "label": "Note" },
+        { "field": "type", "label": "Type" },
+        { "field": "source-type", "label": "Source Type" },
+        { "field": "status", "label": "Status" },
+        { "field": "date", "label": "Date Added" }
+      ]
+    }
+  ]
+}

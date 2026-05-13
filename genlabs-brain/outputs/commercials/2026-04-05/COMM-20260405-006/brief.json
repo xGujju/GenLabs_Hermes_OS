@@ -1,0 +1,48 @@
+{
+  "commercial_id": "COMM-20260405-006",
+  "product_name": "Karamucho กรามโจ รสช็อตชิลลี่",
+  "description": "Karamucho กรามโจ รสช็อตชิลลี่ — Koikeya hot chilli potato chips 88g. Bold black matte packaging, red and yellow Japanese-Thai typography, カラムチョ katakana branding, red chilli burst graphic lower-right, cartoon grandpa mascot on bag, Koikeya logo top-center.",
+  "benefits": "Extreme hot chilli spice with Japanese-quality potato chip crunch, bold recognizable Japanese-Thai branding, 88g family-size snack",
+  "audience": "Thai snack and spice lovers, families, kids and parents, social media audience who love slapstick food comedy",
+  "concept": "The Heist — Thai slapstick comedy. A chubby Thai boy waits for grandpa to fall asleep, sneaks into his sacred chip drawer, steals one Karamucho chip. First bite triggers a massive CGI spice eruption — tears, steam, levitation. Grandpa wakes up, takes the bag back, eats one chip with zero reaction, shrugs, goes back to bed. Kid watches in awe. Scheming grin returns.",
+  "animation_style": "hyperrealistic_cgi",
+  "style_anchor": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail",
+  "character_roster": [
+    {
+      "name": "Grandpa",
+      "role": "foil",
+      "age_build": "Thai elderly man, early 70s, slightly round build",
+      "face_hair": "round wrinkled face, warm brown weathered skin, short white hair",
+      "clothing": "white เสื้อกล้าม sleeveless undershirt, green-brown plaid กางเกงขาก๊วย shorts, worn open-toe rubber slippers",
+      "distinctive": "thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — never on the nose; completely unbothered by spice",
+      "reference_frame": 1
+    },
+    {
+      "name": "Kid",
+      "role": "protagonist",
+      "age_build": "Thai boy, 5-7 years old, chubby cheeks, round face",
+      "face_hair": "warm brown skin, bright wide dark eyes, short black hair",
+      "clothing": "red t-shirt with yellow superhero shield logo and blue cape graphic bold comic book style print, elastic-waist navy blue shorts, bare feet",
+      "distinctive": "chubby fingers, dramatically expressive eyebrows, scheming grin",
+      "reference_frame": 3
+    }
+  ],
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Chips_001/Product_Chips.png",
+  "product_analysis": {
+    "product_name": "Karamucho กรามโจ รสช็อตชิลลี่",
+    "product_category": "food",
+    "product_type": "potato chips",
+    "core_benefit": "Extreme hot chilli spice with Japanese-quality potato chip crunch",
+    "selling_angles": [
+      "Bold black matte packaging with Japanese-Thai katakana branding",
+      "Hot chilli intensity that hits like a cartoon spice eruption",
+      "Japanese quality Koikeya brand with Thai market positioning"
+    ],
+    "pain_solved": "Bland snacks with no excitement or heat payoff",
+    "target_emotion": "Delight, pride, awe — the feeling of a snack so intense it becomes legendary in the household",
+    "tone_direction": "Slapstick comedy, warm Thai family setting, CGI comedy physics — exaggerated reactions for maximum entertainment",
+    "commercial_hook": "แค่ชิ้นเดียว... เปลี่ยนชีวิต"
+  },
+  "date": "2026-04-05"
+}

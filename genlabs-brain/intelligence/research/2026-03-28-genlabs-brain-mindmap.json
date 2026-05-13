@@ -1,0 +1,172 @@
+{
+  "name": "GenLabs Brand & Strategy",
+  "children": [
+    {
+      "name": "Core Identity",
+      "children": [
+        {
+          "name": "AI Creative Engine"
+        },
+        {
+          "name": "Premium AI Commerce Futurism"
+        },
+        {
+          "name": "Thai-Market Aware"
+        },
+        {
+          "name": "Product-First & Commercially Useful"
+        }
+      ]
+    },
+    {
+      "name": "Target Audiences",
+      "children": [
+        {
+          "name": "Solo Product Sellers",
+          "children": [
+            {
+              "name": "Highest Priority"
+            },
+            {
+              "name": "Acute Immediate Pain"
+            }
+          ]
+        },
+        {
+          "name": "Growing SME Owners",
+          "children": [
+            {
+              "name": "Strong ROI Story"
+            },
+            {
+              "name": "Higher LTV"
+            }
+          ]
+        },
+        {
+          "name": "Freelancers & SMMs",
+          "children": [
+            {
+              "name": "Multiply Client Usage"
+            }
+          ]
+        },
+        {
+          "name": "Small Agencies",
+          "children": [
+            {
+              "name": "High Throughput Needs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Messaging Pillars",
+      "children": [
+        {
+          "name": "Speed: Minutes not days"
+        },
+        {
+          "name": "Scale: One photo to many"
+        },
+        {
+          "name": "Savings: Reduce creative costs"
+        },
+        {
+          "name": "Quality: Studio-style visuals"
+        },
+        {
+          "name": "Simplicity: No design skills required"
+        }
+      ]
+    },
+    {
+      "name": "Visual System",
+      "children": [
+        {
+          "name": "Color Palette",
+          "children": [
+            {
+              "name": "Deep Charcoal Black (#0b0f1a)"
+            },
+            {
+              "name": "Hot Orange Glow (#ff6a00)"
+            },
+            {
+              "name": "Pure White Typography"
+            }
+          ]
+        },
+        {
+          "name": "Aesthetic Modes",
+          "children": [
+            {
+              "name": "Glassmorphic Card Stacks"
+            },
+            {
+              "name": "Explosive Statements"
+            },
+            {
+              "name": "Macro Surface Abstracts"
+            },
+            {
+              "name": "3D Geometric Tension"
+            },
+            {
+              "name": "UI Product Mockups"
+            }
+          ]
+        },
+        {
+          "name": "Infographic Layouts",
+          "children": [
+            {
+              "name": "Hub-and-Spoke"
+            },
+            {
+              "name": "Split Before-After"
+            },
+            {
+              "name": "Step-Flow Tables"
+            },
+            {
+              "name": "Flywheel Cascades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Offer Structure",
+      "children": [
+        {
+          "name": "Starter: Campaign Test Pack (฿99)"
+        },
+        {
+          "name": "Growth: Weekly Production (฿399)"
+        },
+        {
+          "name": "Pro: Scale Engine (฿999)"
+        }
+      ]
+    },
+    {
+      "name": "Language & Tone",
+      "children": [
+        {
+          "name": "Thai-First Default"
+        },
+        {
+          "name": "Natural Thai Rhythm"
+        },
+        {
+          "name": "Friendly but Professional"
+        },
+        {
+          "name": "Action-Oriented & Useful"
+        }
+      ]
+    }
+  ]
+}

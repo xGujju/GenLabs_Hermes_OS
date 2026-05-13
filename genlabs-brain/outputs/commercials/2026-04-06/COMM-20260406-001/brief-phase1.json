@@ -1,0 +1,32 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Overwhelmed at desk",
+      "characters_in_frame": ["Beach Guy"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Beach Guy maintaining exact appearance — round friendly face, warm medium-brown skin, short black hair slightly messy, plain white t-shirt and dark navy shorts, bare feet, expressive wide eyes showing exhaustion — identical to their approved portrait reference. Beach Guy slumped at a cluttered wooden desk late at night, surrounded by scattered papers, sticky notes, empty coffee cups, and a glowing laptop screen. His wide eyes are drooping with exhaustion, dark circles visible. The room is dimly lit with a single warm desk lamp casting long shadows. Piles of product photos and to-do lists overwhelm the frame. 9:16 vertical composition, tight mid-shot, deep shadows in corners, soft warm amber light on his tired face. Thai apartment bedroom background, slightly out of focus. Mood: drowning in work."
+    },
+    {
+      "number": 2,
+      "scene_title": "One photo uploaded",
+      "characters_in_frame": ["Beach Guy"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Beach Guy maintaining exact appearance — round friendly face, warm medium-brown skin, short black hair slightly messy, plain white t-shirt and dark navy shorts, bare feet, expressive wide eyes — identical to their approved portrait reference. Beach Guy sitting upright, leaning slightly toward his glowing laptop screen with cautious curiosity. The screen displays a clean modern UI — GenLabs — with a single product photo being dragged into an upload zone. His finger hovers over the mouse. The room is the same apartment desk but now slightly brighter. His wide eyes are alert and curious, the exhaustion replaced with a spark of interest. 9:16 vertical composition, medium close-up on face and laptop screen. Warm light from the screen illuminates his face. Mood: one small action, everything about to change."
+    },
+    {
+      "number": 3,
+      "scene_title": "Content floods the screen",
+      "characters_in_frame": ["Beach Guy"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Beach Guy maintaining exact appearance — round friendly face, warm medium-brown skin, short black hair slightly messy, plain white t-shirt and dark navy shorts, bare feet, expressive wide eyes wide open in delight — identical to their approved portrait reference. Beach Guy leaning back in his chair, jaw slightly dropped, eyes wide with amazement. His laptop screen explodes with a beautiful grid of 30+ polished product images in different styles — lifestyle shots, studio shots, luxury edits, vibrant backgrounds — all generated from one photo. The images cascade across the screen in a glowing burst. Warm golden light from the screen washes over his face. His hands are raised slightly, palms up in disbelief and joy. 9:16 vertical composition, slightly wider shot to show both him and the glowing screen. Mood: pure disbelief turning into joy."
+    },
+    {
+      "number": 4,
+      "scene_title": "Beach, coconut, done",
+      "characters_in_frame": ["Beach Guy"],
+      "needs_product_ref": false,
+      "prompt": "Pixar 3D CGI animation style — polished subsurface skin shading, expressive 3D characters, warm cinematic lighting, depth-of-field bokeh. With Beach Guy maintaining exact appearance — round friendly face, warm medium-brown skin, short black hair slightly messy, plain white t-shirt and dark navy shorts, bare feet, expressive wide eyes soft and relaxed — identical to their approved portrait reference. Beach Guy sitting in a low wooden beach chair on a golden sandy beach, late afternoon golden hour light. He holds a fresh coconut drink with a straw in one hand, the other arm resting loosely on the armrest. His phone lies face-down on the armrest — untouched. He looks out toward the ocean with a soft, satisfied smile. Gentle turquoise waves in the background, soft sea breeze rustling his hair slightly. The scene is warm, golden, completely peaceful. 9:16 vertical composition, medium shot, warm bokeh on the ocean background. Mood: earned rest — the feeling of someone who finished something big."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "commercial_id": "COMM-20260405-008",
+  "product_name": "Karamucho กรามโจ รสช็อตชิลลี่",
+  "description": "Karamucho กรามโจ รสช็อตชิลลี่ by Koikeya — 88g hot chilli potato chips. Bold black matte packaging, red and yellow Japanese-Thai typography, カラムチョ katakana branding, red chilli burst graphic lower-right, cartoon grandpa mascot on bag, Koikeya 湖 logo top-center.",
+  "benefits": "Intensely spicy hot chilli flavor, satisfying crunch, 88g generous pack, Koikeya Japanese original recipe",
+  "audience": "Thai snack lovers aged 8–35 who crave intense spicy flavors and bold snacking experiences",
+  "concept": "Thai slapstick comedy. A chubby Thai boy (5-7yo) waits for grandpa to fall asleep, then sneaks into his sacred chip drawer and steals one Karamucho chip. First bite triggers a massive CGI spice eruption — tears, steam, levitation, the works. Grandpa wakes up, shuffles over unbothered, takes the bag back, eats one chip with zero reaction, shrugs, goes back to bed. Kid watches in awe. Kid's scheming grin returns at the end.",
+  "animation_style": "hyperrealistic",
+  "style_anchor": "Hyperrealistic cinematic render — photorealistic quality indistinguishable from film photography, 8K natural skin texture with visible pores and surface imperfections on all characters regardless of age, film-grade color grading, volumetric lighting, no CGI skin smoothing, no subsurface glow sheen, no polished VFX render finish, no cartoon, no animation, no illustrated style",
+  "character_roster": [
+    {
+      "name": "Grandpa",
+      "role": "supporting",
+      "age_build": "elderly Thai man, early 70s, slightly round build",
+      "face_hair": "round wrinkled face, warm brown weathered skin, short white hair, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows not on the nose",
+      "clothing": "white เสื้อกล้าม sleeveless undershirt, green-brown plaid กางเกงขาก๊วย baggy shorts, worn open-toe rubber slippers",
+      "distinctive": "thick black-rimmed reading glasses pushed up onto forehead above the eyebrows not on the nose, slightly round belly",
+      "portrait_prompt": "Hyperrealistic cinematic render — photorealistic quality indistinguishable from film photography, 8K natural skin texture with visible pores and surface imperfections on all characters regardless of age, film-grade color grading, volumetric lighting, no CGI skin smoothing, no subsurface glow sheen, no polished VFX render finish, no cartoon, no animation, no illustrated style. Full-body character portrait, 9:16 vertical framing, clean neutral dark studio background, soft even frontal lighting. Elderly Thai man, early 70s, slightly round build, round wrinkled face, warm brown weathered skin with deep forehead lines and laugh lines, short white hair, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows not on the nose, wearing white sleeveless undershirt เสื้อกล้าม, green-brown plaid กางเกงขาก๊วย baggy shorts, worn open-toe rubber slippers. Standing facing camera directly, neutral calm expression, arms relaxed at sides. Full body visible from head to toe. All clothing details and facial features clearly visible. Character visual reference sheet."
+    },
+    {
+      "name": "Kid",
+      "role": "protagonist",
+      "age_build": "Thai boy, 5-7 years old, chubby cheeks, round face, slightly chubby build",
+      "face_hair": "round chubby face, warm brown skin with natural visible skin pores on cheeks, natural warm skin tone variation, slight natural redness on cheekbones, no CGI skin smoothing, no subsurface glow, no polished render finish, bright wide dark eyes, short black hair",
+      "clothing": "red t-shirt with yellow superhero shield logo and blue cape graphic bold comic book style print, elastic-waist navy blue shorts, bare feet",
+      "distinctive": "chubby fingers, dramatically expressive eyebrows, pudgy round cheeks",
+      "portrait_prompt": "Hyperrealistic cinematic render — photorealistic quality indistinguishable from film photography, 8K natural skin texture with visible pores and surface imperfections on all characters regardless of age, film-grade color grading, volumetric lighting, no CGI skin smoothing, no subsurface glow sheen, no polished VFX render finish, no cartoon, no animation, no illustrated style. Full-body character portrait, 9:16 vertical framing, clean neutral dark studio background, soft even frontal lighting. Thai boy 5-7 years old, chubby build, round chubby face, warm brown skin with natural visible skin pores on cheeks, natural warm skin tone variation, slight natural redness on cheekbones, no CGI skin smoothing, no subsurface glow, no polished render finish, bright wide dark eyes, short black hair, wearing red t-shirt with yellow superhero shield logo and blue cape graphic bold comic book style print, elastic-waist navy blue shorts, bare feet. Chubby fingers, dramatically expressive eyebrows, pudgy round cheeks. Standing facing camera directly, neutral expression, arms relaxed at sides. Full body visible from head to toe. All clothing details and facial features clearly visible. Character visual reference sheet."
+    }
+  ],
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Chips_001/Product_Chips.png",
+  "product_analysis": {
+    "product_name": "Karamucho กรามโจ รสช็อตชิลลี่",
+    "product_category": "snack",
+    "product_type": "potato chips",
+    "core_benefit": "explosively intense hot chilli flavor that hits hard and keeps you coming back",
+    "selling_angles": [
+      "Koikeya Japanese original recipe — the brand that invented hot chilli chips in Japan",
+      "88g generous pack — enough to share, bold enough to finish alone",
+      "Satisfyingly addictive crunch with a heat level that surprises even adults"
+    ],
+    "pain_solved": "Craving an intense, bold snacking experience that ordinary chips can't deliver",
+    "target_emotion": "thrill, indulgence, addictive satisfaction",
+    "tone_direction": "appetite-driven, warm, craveable, playful and energetic — slapstick humor amplifies the spice intensity",
+    "commercial_hook": "เผ็ดจนต้องหยุด... แต่หยุดไม่ได้"
+  },
+  "date": "2026-04-05"
+}

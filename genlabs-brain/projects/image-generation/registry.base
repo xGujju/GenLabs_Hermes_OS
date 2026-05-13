@@ -1,0 +1,30 @@
+{
+  "filters": [],
+  "order": [],
+  "schemaVersion": 1,
+  "view": {
+    "type": "table"
+  },
+  "columns": [
+    {
+      "id": "file",
+      "width": 200
+    },
+    {
+      "formula": "date",
+      "id": "date",
+      "width": 120
+    },
+    {
+      "formula": "status",
+      "id": "status",
+      "width": 120
+    },
+    {
+      "formula": "tags",
+      "id": "tags",
+      "width": 200
+    }
+  ],
+  "formula": "file.folder = \"projects/image-generation\" AND file.extension = \"md\" AND file.name != \"README\""
+}

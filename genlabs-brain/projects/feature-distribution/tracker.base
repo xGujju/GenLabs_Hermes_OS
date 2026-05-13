@@ -1,0 +1,56 @@
+filters:
+  and:
+    - file.inFolder("projects/feature-distribution")
+    - 'file.ext == "md"'
+    - 'file.name != "tracker"'
+
+formulas:
+  channels_done: 'if(status == "done", "all", "")'
+
+properties:
+  status:
+    displayName: "Status"
+  date:
+    displayName: "Ship Date"
+
+views:
+  - type: table
+    name: "All Features"
+    order:
+      - file.name
+      - status
+      - date
+      - tags
+    groupBy:
+      property: status
+      direction: ASC
+
+  - type: table
+    name: "Queued"
+    filters:
+      and:
+        - 'status == "queued"'
+    order:
+      - file.name
+      - date
+      - tags
+
+  - type: table
+    name: "In Progress"
+    filters:
+      and:
+        - 'status == "in-progress"'
+    order:
+      - file.name
+      - date
+      - tags
+
+  - type: table
+    name: "Done"
+    filters:
+      and:
+        - 'status == "done"'
+    order:
+      - file.name
+      - date
+      - tags

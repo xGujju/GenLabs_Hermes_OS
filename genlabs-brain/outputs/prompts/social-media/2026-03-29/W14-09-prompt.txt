@@ -1,0 +1,11 @@
+Hyper-realistic 3D commercial render, Octane render quality, cinematic depth with spatial Z-axis layering. A single Thai snack product package — crispy rice crackers in branded foil bag — sits elevated on a glowing #ff6a00 octagonal 3D podium at center-frame. Radiating outward from the podium in concentric radial geometry: 9 floating frosted glassmorphic 3D volumes arranged in a 3x3 batch grid formation, each slightly offset in Z-depth with diminishing scale as they recede into infinite cinematic depth. Each volume contains a different campaign visual of the same snack product — different angles, backgrounds, and crop ratios. Pulsating orange laser beam connections traverse 3D space from the center podium to each output volume. Floating platform badges rendered as frosted glass bodies with orange inner glow hover near each output: Instagram, Facebook, TikTok, Lazada labels as crisp white text on each badge. Background: matte deep charcoal architectural void #0b0f1a with volumetric warm orange bloom from center-back dissolving into #05070d at frame edges. Global illumination with indirect bounce fills the spaces between floating volumes.
+
+CRITICAL TEXT RULES — render these exact Thai strings, no rewrites:
+- TOP TITLE: "แคมเปญขนมเจ้าเดียว" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, physical 3D typographic presence, white #ffffff, upper frame in protected dark zone, text casts micro-shadows on background surface
+- CENTER STAT LEFT: "1 รอบ" — massive 3D-extruded typography, #ff6a00 orange glow with white face, left of center podium
+- CENTER STAT RIGHT: "9 ชิ้นงาน" — massive 3D-extruded typography, #ff6a00 orange glow with white face, right of center podium
+- BOTTOM TAGLINE: "ครบ IG FB TikTok Lazada ในรอบเดียว" — medium weight white text, bottom-center, floating in Z-space with subtle cast shadow
+- PLATFORM LABELS on each output volume: "Instagram", "Facebook", "TikTok", "Lazada" — crisp UI-grade white label text on frosted glass badges
+
+STYLE: cinematic 3D campaign batch grid, hub-and-spoke radial composition, glassmorphic output volumes, volumetric laser connections, implied infinite output multiplicity
+COLORS: #0b0f1a background, #05070d deep void edges, #ff6a00 primary glow and beams, #ff7a1a warm accent halo, #ffffff all text and labels

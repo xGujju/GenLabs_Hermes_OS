@@ -1,0 +1,52 @@
+{
+  "product_type": "food packaging",
+  "product_detail": "Koikeya Karamucho Hot Chilli potato chips",
+  "feature_shown": "AI visual and graphic design generation",
+  "output_count": 10,
+  "output_styles": [
+    "Motion",
+    "Selfie",
+    "Character Spotlight",
+    "Promo Burst",
+    "Action",
+    "Flash Sale",
+    "Bold Graphic",
+    "QuickGen Template: Floating..."
+  ],
+  "key_moments": [
+    {
+      "timestamp_sec": 0.0,
+      "event": "recording_start"
+    },
+    {
+      "timestamp_sec": 0.1,
+      "event": "upload_start",
+      "description": "user clicks to upload a product photo"
+    },
+    {
+      "timestamp_sec": 6.8,
+      "event": "generation_start",
+      "description": "AI starts generating after user clicks 'Quick Generate'"
+    },
+    {
+      "timestamp_sec": 284.5,
+      "event": "reveal_start",
+      "description": "first generated images appear on screen"
+    },
+    {
+      "timestamp_sec": 337.3,
+      "event": "recording_end"
+    }
+  ],
+  "static_segments": [
+    {
+      "start_sec": 7.5,
+      "end_sec": 284.0,
+      "reason": "ai_processing_wait"
+    }
+  ],
+  "duration_sec": 337.3,
+  "suggested_hook": "คิดคอนเทนต์ไม่ออก? แค่มีรูปสินค้า 1 รูป GenLabs AI ก็สร้างรูปโฆษณาให้เป็น 10 แบบในคลิกเดียว!",
+  "category": "food",
+  "cut_duration_sec": 27.3
+}

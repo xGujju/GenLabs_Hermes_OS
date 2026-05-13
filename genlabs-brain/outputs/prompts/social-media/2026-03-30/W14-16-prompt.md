@@ -1,0 +1,31 @@
+---
+tags: [source/intake]
+post-id: W14-16
+date: 2026-03-30
+channel: IG+TikTok+FB
+ratio: "4:5"
+model: nano-banana-2
+---
+
+```json
+{
+  "prompt": "Hyper-realistic 3D commercial render. Octane render quality. Cinematic depth with spatial Z-axis layering. Matte deep charcoal architectural void #0b0f1a absorbing ambient light, dissolving into #05070d at frame edges with volumetric fog and atmospheric haze adding depth. Subject: product transformation flow — a single luxury handbag (structured leather tote, rich burgundy leather with PBR specular highlight, gold hardware clasp and buckle detail, visible stitching grain) as the hero input on the left, transforming into multiple platform-formatted outputs on the right. LEFT INPUT ZONE: the handbag elevated on a glowing octagonal 3D podium with matte dark surface and #ff6a00 orange rim glow at base edge. The bag is physically large, dominating the left third — hyper-realistic leather material with subsurface scattering on edges where light passes through thinner leather, gold hardware catching cinematic Octane rim lighting with hot #ff6a00 edge separation against deep void background. A single raw photograph frame (frosted glassmorphic volume) floats behind the bag showing the original upload. CENTER TRANSFORMATION: a physical 3D architectural bridge/conduit — not a flat arrow — with volumetric orange #ff6a00 energy flowing through it, glowing luminescent structure connecting input bag to output formats. Orange subsurface bloom radiating from the conduit walls, energy particles streaming rightward. The bridge has near-black anodized carbon fiber panel texture with glowing #ff6a00 fault lines. RIGHT OUTPUT ZONE: 4 floating frosted glassmorphic 3D format panels at varying Z-depths, each showing the SAME handbag but resized and recomposed for different platforms — Panel 1 (largest, foreground): 1:1 square format labeled 'IG สี่เหลี่ยม' with the bag in center-crop studio style. Panel 2: tall 9:16 vertical format labeled 'TikTok แนวตั้ง' with the bag in full vertical lifestyle composition. Panel 3: wide 16:9 landscape format labeled 'แบนเนอร์ Lazada' with the bag plus promotional space. Panel 4 (smallest, receding): 4:5 format labeled 'IG โพสต์' with the bag in portrait composition. Each panel is a translucent glassmorphic shard with luminous edge glow and internal orange refraction. Format ratio labels rendered as luminous technical geometry on each panel corner. Panels recede into depth at diminishing scale — implied infinite output multiplicity. Between panels: floating platform badge elements — frosted glass body with orange inner glow and white platform name label (Instagram, TikTok, Lazada).\n\nCRITICAL TEXT RULES — render these EXACT Thai strings, do not translate or substitute English:\nTOP TITLE: 'รูปกระเป๋า 1 ใบ → IG สี่เหลี่ยม, TikTok แนวตั้ง, แบนเนอร์ Lazada' in white #ffffff, ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, physical 3D typographic presence with micro-shadows, text in protected dark zone at upper frame. NO ENGLISH in title — render exact Thai only.\nSUB TITLE: 'ครบจบในรอบเดียว' in white #ffffff, lighter weight, directly below headline.\nFORMAT LABELS: 'IG สี่เหลี่ยม' / 'TikTok แนวตั้ง' / 'แบนเนอร์ Lazada' / 'IG โพสต์' in white #ffffff on each respective glassmorphic panel as clean UI label. All labels must be Thai — do not render 'square', 'vertical', 'banner' in English.\nBOTTOM CTA: '1 อัปโหลด ได้ครบทุกแพลตฟอร์ม' in white #ffffff as floating holographic label with orange #ff6a00 inner glow at bottom of frame.\n\nSTYLE: cinematic 3D, volumetric lighting, subsurface scattering, glassmorphic format panels, transformation flow composition\nCOLORS: #0b0f1a background, #05070d deep void edges, #ff6a00 primary glow and energy conduit, #ff7a1a warm accent halo, #ffffff text\n\nComposition: center-balanced with strong vertical axis (4:5 format) — hero bag anchored left, transformation bridge center, format outputs cascading right. Camera: 24mm wide, f/8, deep focus — input bag and all output panels sharp. Volumetric warm orange bloom from center transformation bridge — dissolves into #05070d at frame edges. Reserve clean top-center logo area — do not render GenLabs logo in image. Do not beautify. No studio plasticity.",
+  "negative_prompt": "flat 2D composition, CSS border-box styling, painted illustration aesthetic, vector graphic flatness, generic stock photography look, plastic AI surface texture, over-smoothed material surfaces, anatomy normalization, dataset-average proportions, Midjourney watermark grid style, AI hype visual clichés, rainbow gradient palette, pastel color scheme, neon cyberpunk overload, cluttered unstructured layout, generic corporate SaaS blue aesthetic, fake polished GenLabs logo rendered in image, text gibberish or placeholder lorem ipsum, broken Thai glyphs, romanized Thai character substitution, overexposed blown-out highlights, washed-out desaturated background, lens flare excess, heavy film grain crushing detail, deep-fried compression artifacts, studio white product photography background, floating product on plain white background, amateur product photography lighting, flat icon symbols non-3D, beautification filter skin smoothing, no white studio background, no catalog photography, no flat lay without depth, no prompt label text visible in image",
+  "settings": {
+    "style": "Octane render quality, hyper-realistic 3D commercial render, cinematic depth with spatial Z-axis layering",
+    "lighting": "volumetric warm orange bloom from center transformation bridge, cinematic Octane rim lighting on hero handbag with hot #ff6a00 edge separation, subsurface scattering through glassmorphic format panels, dissolves to #05070d at edges",
+    "camera_angle": "24mm wide, f/8, deep focus, left-to-right transformation flow",
+    "depth_of_field": "deep — hero bag and all format panels sharp, background void dissolved into atmospheric haze",
+    "quality": "ultra-sharp, commercially usable, brand-safe, anti-aliased edge rendering"
+  },
+  "meta": {
+    "mode": "dense-marketing",
+    "temperature": "warm-dark",
+    "sub_type": "Hub-and-Spoke / Format Panels",
+    "text_mode": "text-rendered-in-image",
+    "logo_mode": "logo-added-in-post",
+    "logo_placement": "top-center",
+    "aspect_ratio": "4:5"
+  }
+}
+```

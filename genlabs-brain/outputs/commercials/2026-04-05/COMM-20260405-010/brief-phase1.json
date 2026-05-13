@@ -1,0 +1,184 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Fabric Breath",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading, NOT illustration, NOT CGI render. Shot on Hasselblad H6D, 120mm macro lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — black high-gloss marble floor, warm golden chandeliers in deep background bokeh, dark ambient depth, opulent and cinematic. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, sharp features, dark dramatic lip, heavy black liner, confident commanding presence. DRESS LOCK: Deep crimson bandage midi dress — structured horizontal banding from bust to hem, sweetheart neckline, corset-style bodice. Nude stiletto heels. Maintain exact character and dress from reference image. SHOT: Extreme close-up on the dress ribcage and waist area — camera fills the 9:16 vertical frame entirely with the crimson horizontal banding. The fabric is lit from the left with a single warm chandelier rake — every band edge catches golden light, shadows fall between each horizontal stripe creating a dramatic relief pattern. The fabric stretches and releases subtly with breathing — one band pulls tighter than the others. Ultra-sharp fabric texture: individual threads visible, slight sheen on the velvet bands, matte contrast on the mesh panels between. Shallow depth of field — only 3cm of fabric in perfect focus, rest softly blurred. No face visible. No floor visible. Pure crimson texture drama."
+    },
+    {
+      "number": 2,
+      "scene_title": "Heel Strike",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. NO TEXT IN IMAGE — no watermarks, no camera labels, no typography, no overlays of any kind. LOCATION LOCKED: European palazzo grand salon corridor — black high-gloss marble floor with mirror-like reflection quality, warm golden chandeliers visible far above in bokeh. CHARACTER LOCK: Thai woman, late 20s. DRESS LOCK: Deep crimson bandage midi dress hem and legs. Nude pointed-toe stiletto heel. Maintain exact character and dress from reference image. SHOT: Extreme low angle from floor level looking along the black marble. The heel and ankle fill 70% of the 9:16 vertical frame — extreme close-up on the stiletto heel making contact with marble. The reflection beneath blooms gold and crimson in the high-gloss marble — a perfect inverted mirror image. The dress hem edge — deep crimson horizontal bands — visible in upper third of frame. The chandeliers are blurred gold points reflected in the marble ahead. Ultra-sharp focus on the heel tip and marble contact point. HARD RULE: absolutely no text, watermarks, or labels anywhere in the image."
+    },
+    {
+      "number": 3,
+      "scene_title": "Neckline Light",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — warm golden chandeliers in background bokeh, dark deep ambient. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, sharp features, dark lip, heavy liner. DRESS LOCK: Deep crimson bandage midi dress — sweetheart neckline, corset-style bodice with horizontal banding from bust. Maintain exact character and dress from reference image. SHOT: Close-up on the sweetheart neckline and collarbone area — camera fills 9:16 vertical frame from mid-chest to the base of the chin. The sweetheart neckline curves are razor-sharp against skin. A single chandelier light source rakes from above-right — golden light catches the top curve of the dress edge where it meets the skin, creating a bright golden highlight line along the entire neckline edge. The collarbone above is lit dramatically — bone structure visible beneath smooth skin, subsurface scattering warm amber-toned. The crimson corset banding below the neckline graduates into deep shadow at the bottom of frame. Ultra-sharp skin pores at collarbone. Dark dramatic atmosphere."
+    },
+    {
+      "number": 4,
+      "scene_title": "Hand on Hip",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 100mm lens, f/1.6. LOCATION LOCKED: European palazzo grand salon corridor — black marble floor, golden chandeliers in bokeh background. CHARACTER LOCK: Thai woman, late 20s, dark dramatic makeup. DRESS LOCK: Deep crimson bandage midi dress — horizontal banding at waist and hip area. Maintain exact character and dress from reference image. SHOT: Close-up on the hip and waist — one hand pressing against the dress side. Long fingers with dark nail against deep crimson banding. The palm presses into the fabric — the bands compress and release beneath the pressure, fabric tension visible along each stripe. The hand is lit from above by chandelier amber — each finger catches golden light along the edge, nails gleaming dark. The dress horizontal bands at the hip create a graphic repeating pattern that the hand interrupts. Shallow depth of field: hand perfectly sharp, dress bands in foreground and background softly blurred. Ultra-detailed skin at the hand — knuckle creases, fine lines, subtle skin texture."
+    },
+    {
+      "number": 5,
+      "scene_title": "Shoulder from Behind",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers visible as warm bokeh points of light crowning the composition. Dark ambient depth. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo. DRESS LOCK: Deep crimson bandage midi dress — wide shoulder strap, structured back. Maintain exact character and dress from reference image. SHOT: Close-up from directly behind and slightly above — bare shoulder and upper back fill the 9:16 vertical frame. The black updo sits precisely at the top of frame — not a single hair out of place, sleek and severe. The wide crimson dress strap runs from mid-frame downward. The bare shoulder and upper back are lit with golden chandelier rim light from in front — the skin edge catches warm gold while the center of the back falls into cool dark shadow. A single tendril of hair has escaped the updo and rests against the neck vertebra. The blurred chandeliers create a crown of warm light points above the updo. Ultra-sharp: hair texture at the nape of the neck, individual updo strands."
+    },
+    {
+      "number": 6,
+      "scene_title": "Profile Dark Lip",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers behind in deep bokeh, dark ambient depth. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, sharp features, dark dramatic lip — deep burgundy-brown, precise edge, full coverage. Heavy black liner extending at outer corner. Maintain exact character from reference image. SHOT: Tight profile close-up — the face in strict profile, filling the 9:16 vertical frame from forehead to just below the chin. The lip is the compositional focal point — dark, precise, powerful. Lips slightly parted — not a smile, not a frown. Absolute neutral authority. The jawline is razor-sharp in profile. The nose bridge is defined. The eye catches chandelier light from in front — the iris lit warm gold, the liner extending like a blade at the outer corner. Behind the profile, the chandeliers smear into long warm gold bokeh streaks. Shallow depth of field: lip and jawline perfectly sharp, ear and nape softly blurred. Pore-level skin realism at the cheek."
+    },
+    {
+      "number": 7,
+      "scene_title": "Waist Torque",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 100mm lens, f/1.6. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers in background bokeh. CHARACTER LOCK: Thai woman, late 20s. DRESS LOCK: Deep crimson bandage midi dress — waist and hip horizontal banding, structured corset silhouette. Maintain exact character and dress from reference image. SHOT: Close-up on the dress waist and mid-section — the character is mid-pivot, twisting at the waist. The horizontal bands compress on one side and stretch on the other, the dress fabric torquing around the waist in a slow-motion implied rotation. The banding is in tension — each horizontal stripe slightly angled from the twist. Chandelier amber light from upper left catches the compressed bands on one side and falls into shadow on the other, creating a dramatic half-lit sculpted look at the waist. The black marble floor is visible blurred below. Ultra-sharp fabric bands in the center of frame — thread tension and fabric weave visible. Motion implied, not motion blur."
+    },
+    {
+      "number": 8,
+      "scene_title": "Eyes Direct",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.2. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers in deep bokeh behind. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, heavy black liner, dark lip. Maintain exact character from reference image. SHOT: Extreme close-up on the eyes — the 9:16 vertical frame is filled from forehead to the bridge of the nose, just catching the top of the lips at the very bottom edge. Both eyes look directly into the lens — heavy-lidded, unflinching, absolute authority. The black liner is thick and precise at the upper lid, extending in a sharp flick at the outer corner. The iris is dark brown with gold chandelier light reflected as a small bright point. The lower lash line is smudged dark. Chandelier light reflections appear in both irises — two small warm crescents of gold. The updo hairline at the forehead catches golden rim light. Ultra-sharp eyelashes — every individual lash visible. Pore-level skin detail at the brow bone and temple. The chandeliers behind smear into warm golden bokeh haloes."
+    },
+    {
+      "number": 9,
+      "scene_title": "Hem in Motion",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. NO TEXT IN IMAGE. LOCATION LOCKED: European palazzo grand salon corridor — black high-gloss marble floor with perfect reflection quality, golden chandelier light reflected in the marble. CHARACTER LOCK: Thai woman, late 20s. DRESS LOCK: Deep crimson bandage midi dress — lower hem edge and thigh slit detail only. Nude stiletto heels. Maintain exact character and dress from reference image. SHOT: EXTREME CLOSE-UP ONLY — camera fills the 9:16 frame entirely with the hem and lower dress from mid-thigh down to just above the ankle. NO full body. NO wide shot. The thigh slit edge is the primary subject — the gap in the crimson horizontal banding, the leg visible through the slit. The dress hem bands at mid-thigh level fill the upper half of frame. The black marble floor fills the lower half — dark mirror surface with a single inverted crimson hem reflection. Only legs, hem, and floor visible. Ultra-sharp hem bands and slit edge. No torso, no face, no background corridor — pure hem geometry."
+    },
+    {
+      "number": 10,
+      "scene_title": "The Return",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. NO TEXT. LOCATION LOCKED: European palazzo grand salon corridor — warm golden chandeliers in background bokeh, dark ambient depth. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, dark lip, heavy liner, sharp commanding presence. Maintain exact character from reference image. SHOT: EXTREME CLOSE-UP on face and neckline only — top of chest to crown of head, 9:16 vertical frame. Character faces camera directly, chin level, direct gaze into lens. Chandeliers form warm gold bokeh crown above the updo. DRESS: Only the sweetheart neckline and upper bodice visible at the very bottom of frame — horizontal crimson bands. THE DRESS HAS ZERO TULLE — it is a solid structured bandage dress with clean horizontal bands and absolutely nothing else. NO trailing fabric, NO sheer layers, NO floating material. Face, updo, and neckline only. No full body."
+    },
+    {
+      "number": 11,
+      "scene_title": "Collarbone Shadow",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 120mm macro lens, f/1.2. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers in background bokeh, deep dark ambient. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo. Maintain exact character from reference image. SHOT: Extreme close-up — collarbone and throat, 9:16 vertical frame filled entirely with neck and upper chest. Single chandelier light source from above-left casts a dramatic diagonal shadow from the collarbone across the upper chest — the collarbone protrusion catches brilliant golden light on top, deep cool shadow beneath. The smooth throat rises toward the chin at the top of frame, jaw barely visible. The dress sweetheart neckline edge catches golden light at the very bottom of frame. Pore-level skin texture — individual skin cells visible. The contrast between the lit collarbone ridge and the shadow beneath is the entire composition. No narrative, pure sculptural beauty."
+    },
+    {
+      "number": 12,
+      "scene_title": "Updo Architecture",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers forming warm bokeh crown above in background. CHARACTER LOCK: Thai woman, late 20s, black hair in severe sleek updo. Maintain exact character from reference image. SHOT: Top-of-head and updo close-up — camera positioned slightly above looking down at the architectural hairdo. The updo fills the center of the 9:16 vertical frame. The black hair is impossibly sleek — every strand lacquered into place, the updo a sculptural form. Chandelier light from behind and above catches the top of the updo — a golden halo of light crowns the black hair. The texture contrast: ultra-smooth black lacquered hair against the warm gold bokeh chandeliers softly haloed behind. The back of the neck is visible below — a single fine hair against the nape. Ultra-sharp individual hair strands at the hairline. The chandeliers are warm smeared gold circles behind."
+    },
+    {
+      "number": 13,
+      "scene_title": "Thigh Slit Geometry",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 100mm lens, f/1.6. LOCATION LOCKED: European palazzo grand salon corridor — black marble floor visible below with gold chandelier reflections. CHARACTER LOCK: Thai woman, late 20s. DRESS LOCK: Deep crimson bandage midi dress — thigh slit area, lower dress. Nude stiletto heels. Maintain exact character and dress from reference image. SHOT: Close-up on the thigh slit — the dress hem from mid-thigh to below the knee, the slit open and revealing the leg. The horizontal crimson bands frame the slit edge on either side — the opening is a precise geometric gap. The leg revealed is smooth, lit by chandelier amber from above — skin catching warm gold against the dark interior of the slit. The marble floor is blurred below with golden chandelier reflections. The dress bands on either side of the slit are ultra-sharp — each individual horizontal stripe delineated. The geometry of textile against skin is the entire subject."
+    },
+    {
+      "number": 14,
+      "scene_title": "Jaw and Liner",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.2. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers behind in deep bokeh. CHARACTER LOCK: Thai woman, late 20s, sharp jawline, heavy black wing liner, dark lip. Maintain exact character from reference image. SHOT: Three-quarter face close-up from slightly below — emphasizing the jawline and the eye liner. The jaw is sharp and defined, catching raking chandelier light from the side — the underside of the jaw in shadow, the jaw ridge itself brilliant gold. The heavy black liner extends past the outer corner of the eye in a precise wing — the line is as sharp as a blade edge. The dark lip catches a subtle specular highlight at the Cupid's bow. The cheekbone catches golden chandelier light from the side. Looking slightly down at camera — controlled, powerful. Shallow depth of field: jaw and liner sharp, ear and background bokeh gold. Pore-level skin realism."
+    },
+    {
+      "number": 15,
+      "scene_title": "Dress Strap Close",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 120mm macro lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers in deep background bokeh. CHARACTER LOCK: Thai woman, late 20s. DRESS LOCK: Deep crimson bandage midi dress — wide shoulder strap and upper bodice. Maintain exact character and dress from reference image. SHOT: Extreme close-up on the shoulder strap — the wide crimson velvet strap fills the vertical center of the 9:16 frame, running from shoulder to the bodice below. The strap surface catches raking chandelier light — velvet texture visible: thousands of individual velvet pile fibers catching warm gold light, the nap direction visible. The skin of the bare shoulder on either side of the strap is smooth and warm-toned. At the bottom of frame, the strap meets the sweetheart bodice edge — a clean architectural seam. Ultra-sharp: velvet fiber texture, seam detail. The chandeliers behind smear into warm gold ribbons of bokeh."
+    },
+    {
+      "number": 16,
+      "scene_title": "Looking Away",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.4. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers behind in deep bokeh, dark ambient depth, blurred crowd far background. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, dark lip, heavy liner. Maintain exact character from reference image. SHOT: Face close-up — character looking off-frame to the left, chin slightly lifted, eyes not engaging the camera. Complete cool disengagement — the most powerful editorial pose, the look that says the subject doesn't need you. The jawline is elevated, the liner extends toward temple. Golden chandelier light from the left catches the cheekbone and the bridge of the nose. The updo is lit from behind by chandelier ambient — a warm halo. The dark lip is in three-quarter view — edge-lit warm gold on the outer lip curve. The blurred salon corridor stretches behind into golden darkness. Shallow depth of field: face sharp, everything behind softly gold."
+    },
+    {
+      "number": 17,
+      "scene_title": "Knee and Hem Fold",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 100mm lens, f/1.6. LOCATION LOCKED: European palazzo grand salon corridor — black marble floor below, golden chandeliers reflected in marble surface. CHARACTER LOCK: Thai woman, late 20s. DRESS LOCK: Deep crimson bandage midi dress — knee area and lower hem, nude stiletto heels. Maintain exact character and dress from reference image. SHOT: Close-up at knee height — the dress hem falls just below the knee, the horizontal banding at the lower hem edge ultra-crisp. The character has shifted weight — the dress pulls slightly against the knee on one side, the fabric in tension against the leg beneath. Chandelier amber from above rakes along the knee-level dress surface — each horizontal band catching a thin line of gold light, the spaces between in shadow. The black marble floor below is a dark mirror with two gold chandelier reflections. The nude stiletto heel is blurred softly at frame bottom. The fabric tension at the knee is the focal point — dress meeting body form."
+    },
+    {
+      "number": 18,
+      "scene_title": "Earring Detail",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 120mm macro lens, f/1.2. LOCATION LOCKED: European palazzo grand salon corridor — golden chandeliers smeared into warm bokeh behind. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, small elegant gold drop earring at the earlobe. Maintain exact character from reference image. SHOT: Extreme close-up on the ear and neck — the updo creates a clean line above the ear, the nape of the neck below, and a simple gold drop earring catches chandelier light at the earlobe. The earring is the compositional anchor — catching brilliant warm gold light, the drop swaying microscopically. The skin of the neck and jaw is smooth and warm, lit by chandelier amber from the front. Individual updo hairs visible at the hairline above the ear. The ear itself is perfectly clean. The gold earring against the dark updo and warm skin — three tones in perfect editorial composition. Ultra-sharp: earring surface, nape hair strands, earlobe skin texture."
+    },
+    {
+      "number": 19,
+      "scene_title": "Power Walk Side",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D, 85mm lens, f/1.8. LOCATION LOCKED: European palazzo grand salon corridor — character walks along the corridor, golden chandeliers in line above creating a ceiling of warm light points, black marble floor below with running gold reflections. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, dark lip, heavy liner. DRESS LOCK: Deep crimson bandage midi dress full body, nude stiletto heels. Maintain exact character and dress from reference image. SHOT: Side profile full-length — character in mid-stride from the left side. 9:16 vertical frame captures the full length of the dress from updo crown to heel. The stride is deliberate — one heel mid-air, the other on marble, the thigh slit opening mid-stride. The dress horizontal banding runs perfectly level across the frame — the geometry of the dress contrasts with the diagonal energy of the stride. The corridor chandeliers form a perspective line above, narrowing ahead. The marble floor reflection runs below. Shallow depth of field: character sharp, corridor ahead and behind blurred gold."
+    },
+    {
+      "number": 20,
+      "scene_title": "Final Frame — Direct Gaze",
+      "character": "woman_ref",
+      "characters_in_frame": ["woman_ref"],
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. NO TEXT IN IMAGE. LOCATION LOCKED: European palazzo grand salon corridor — black marble floor, grand golden chandeliers above forming a crown of warm light, dark ambient depth, blurred crowd far behind. CHARACTER LOCK: Thai woman, late 20s, black hair in sleek updo, dark dramatic lip, heavy black liner, sharp defined features, commanding presence. DRESS LOCK: Deep crimson bandage midi dress — sweetheart neckline, structured horizontal banding, NO tulle, NO sheer overlay, NO extra fabric trailing — solid structured crimson bandage dress exactly as in the character reference. Maintain exact character and dress from reference image. SHOT: Bust-to-face close-up — from chest up, NOT full body. Character faces camera directly. Chin level. Direct gaze into lens. Absolute still authority. The chandeliers crown behind the updo as warm gold bokeh. HARD RULES: absolutely NO props, NO bottles, NO objects, NO products placed beside or in front of the character — the character and the dress are the only subjects. NO text, NO watermarks. NO tulle."
+    }
+  ]
+}

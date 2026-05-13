@@ -1,0 +1,11 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A split lightning before-after price comparison in deep cinematic 3D space. Left half: a physical tactile photography studio scene submerged in hazy warm volumetric fog #f5e6d0 background — a vintage camera on a tripod, expensive lighting rig, a Thai dessert snack (colorful khanom chan layered cake) sitting on a plain white surface under amateur studio lights. The atmosphere feels heavy, expensive, slow. Right half: ultra-sleek hyper-reflective dark tech 3D space #0b0f1a with intense orange subsurface glow — the same Thai dessert product floating on a glowing octagonal 3D podium, surrounded by cascading 3D glassmorphic output shards fanning outward showing multiple creative styles, implied infinite output multiplicity. Center divider: an explosive 3D lightning bolt energy column cutting through the atmosphere — blinding volumetric orange-white emission #ff6a00 core with electrical discharge tendrils. Massive extruded 3D typography price comparison anchored at center.
+
+CRITICAL TEXT RULES — render these exact Thai strings:
+TOP TITLE: "ค่าถ่ายรูปขนม เปรียบเทียบ" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, white #ffffff, physical 3D typographic presence, upper frame
+LEFT PRICE: "฿3,000 / เซ็ต" — large 3D-extruded slab typography, dark matte color on warm beige side
+RIGHT PRICE: "฿10 / ภาพ" — massive 3D-extruded editorial typography, glowing white with orange rim light on dark side
+BOTTOM: "คิดดูเอง — GenLabs เริ่มต้น ฿99" — bold white, bottom center, text in protected dark zone
+
+STYLE: Octane render quality, split lightning composition, cinematic depth, physically based rendering, explosive energy divider
+COLORS: Left #f5e6d0 warm fog, Right #0b0f1a dark void, Center lightning #ff6a00 core #ffffff edge, #ff7a1a warm bloom
+Reserve clean top-center logo area — do not render GenLabs logo in image.

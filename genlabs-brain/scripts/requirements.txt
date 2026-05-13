@@ -1,0 +1,5 @@
+fal-client
+requests
+boto3
+google-generativeai
+anthropic

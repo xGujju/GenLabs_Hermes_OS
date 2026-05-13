@@ -1,0 +1,144 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Grandpa Nods Off",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — identical to their approved portrait reference. Grandpa slumped deep in a worn rattan armchair in a cozy Thai living room, chin dropped to chest, mouth slightly open in deep sleep. Evening warm tungsten light from a single ceiling bulb, golden-amber tones. Cluttered shelves, an old wooden TV cabinet, retro Thai decor. A small wooden drawer unit sits to the right of his chair — one drawer slightly ajar with a distinctive black snack bag tucked inside, barely visible. Camera at mid-level, wide shot, warm shallow depth of field."
+    },
+    {
+      "number": 2,
+      "scene_title": "Kid Peeks Around Corner",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid peeking around the doorframe into the living room, only the left half of his chubby face visible, one large dark eye wide open and scheming, single eyebrow arched dramatically high. Low angle looking up slightly toward the doorframe. Deep shadow in the hallway behind him, warm living room light spilling across his face. Expression: pure plotting mischief. Camera close-medium, tight framing on face and fingers gripping doorframe."
+    },
+    {
+      "number": 3,
+      "scene_title": "Tiptoeing Across the Room",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid tiptoeing across polished tile floor in extreme slow-motion exaggeration — arms outstretched for balance, one bare foot raised mid-step, toes spread, face frozen in comically intense concentration. Grandpa visible and blurred in background still asleep in his rattan chair. Warm amber room light, slight motion blur on raised foot. Wide shot from low angle, full body visible, golden tile floor reflection."
+    },
+    {
+      "number": 4,
+      "scene_title": "Kid Reaches the Drawer",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid crouching low in front of the old wooden drawer unit, chubby hand resting on the small brass handle, holding his breath. Eyes enormous with anticipation, eyebrows knitted in extreme concentration. Low-angle medium shot looking up at kid, drawer handle level with camera. Golden warm room light from behind casting long shadows. Grandpa's slippered feet visible and blurred in far background."
+    },
+    {
+      "number": 5,
+      "scene_title": "Sacred Drawer Opens",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. The wooden drawer slowly sliding open revealing a Karamucho 88g potato chip bag inside — black matte packaging with bold カラムチョ yellow katakana text, กรามโจ red Thai typography, KOIKEYA logo top-center, red chilli burst graphic lower-right. The bag is lit dramatically from above as if a treasure chest has opened — warm golden light spilling across the black packaging, hero-product glow. Kid's wide eyes reflected in the glossy drawer edge. Close-medium shot focused on drawer and kid's awestruck face."
+    },
+    {
+      "number": 6,
+      "scene_title": "Chubby Hand Steals the Bag",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Extreme close-up on Kid's chubby fingers carefully, slowly pulling the Karamucho 88g black matte bag from the drawer — black packaging with yellow カラムチョ katakana and red กรามโจ Thai text clearly visible. Fingers pinching the top of the bag with delicate precision. Macro detail on fingerprint texture against matte black packaging surface. Warm tungsten side-lighting. Shallow depth of field, drawer edge sharp in foreground."
+    },
+    {
+      "number": 7,
+      "scene_title": "One Chip Extracted",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid sitting cross-legged on the tile floor holding a single ridged potato chip up between chubby thumb and forefinger at eye level — the chip glowing orange-gold in the warm light, crinkled surface texture sharp in macro focus. Kid's face behind it, eyes wide with reverence as if holding a precious artifact. Medium close-up, face and chip in center frame. Warm amber bokeh background. Dramatic single overhead key light."
+    },
+    {
+      "number": 8,
+      "scene_title": "Pre-Bite Tension",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Extreme close-up on Kid's face — mouth open wide, the single golden chip descending toward his tongue in slow motion. Chubby cheeks puffed, eyebrows at maximum height, eyes enormous with anticipation. Shallow depth of field, lips and chip in razor-sharp focus, dramatic rim lighting catching saliva on lower lip. The chip catches the light — surface detail of ridges and seasoning dust visible in 8K macro clarity."
+    },
+    {
+      "number": 9,
+      "scene_title": "First Crunch Lands",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid mid-crunch — chip crushed between back teeth, mouth slightly open, eyes snapping wide as the flavor lands. Face caught in that precise millisecond between 'this is fine' and 'something is wrong.' Eyebrows starting to furrow. Upper lip twitching. Extreme close-up on the face, forehead to chin. Warm amber key light. Ultra-realistic skin pore detail, sweat beginning to form on upper lip."
+    },
+    {
+      "number": 10,
+      "scene_title": "Heat Begins Building",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid's face shifting from shocked to overwhelmed — skin tone visibly reddening across cheeks and nose, pupils dilating wide, eyebrows pressed together in anguish, lips pressed tight trying to contain the heat. First tear forming in the corner of right eye. Medium close-up, face filling frame. The ambient light around him subtly shifting from warm amber to a faint orange-red tint — environmental color bleed beginning. Volumetric heat haze beginning to shimmer around face."
+    },
+    {
+      "number": 11,
+      "scene_title": "Eruption Starts",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid's face in full heat panic — tears streaming in two fat streams down both cheeks, nose running, face blazing deep scarlet-red, steam rising visibly from top of head and both ears as VFX vapor columns in warm orange-red. Jaw clenched, eyebrows in a desperate peak, both hands pressing against cheeks. The room behind him now bathed in orange-red heat glow. Medium shot from chest up. Volumetric steam particles lit from below."
+    },
+    {
+      "number": 12,
+      "scene_title": "Full Chaos Eruption",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid in full CGI spice eruption — body surrounded by a blazing orange-red fire-energy aura, short black hair standing up straight with static electricity, tears blasting horizontally off both cheeks like jets, steam geyser exploding from top of head, tongue flapping, eyes spinning in different directions. Full body wide shot, kid center frame. The floor tiles cracking under the heat pressure. Room light completely overtaken by explosive orange-red volumetric glow. Dramatic low angle."
+    },
+    {
+      "number": 13,
+      "scene_title": "Kid Levitates",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid completely levitating off the floor — feet dangling 40cm above the tiles, body rigid and vibrating, arms straight out at sides, entire body wrapped in a towering column of red-orange spice energy. Bare feet visible from below, toes pointing downward. The wooden drawer unit blown open behind him. Orange embers and chilli sparks raining down. Extreme wide shot from low angle, kid floating center frame against a burning amber-red lit ceiling. Cinematic anamorphic lens."
+    },
+    {
+      "number": 14,
+      "scene_title": "Grandpa's Eye Opens",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — identical to their approved portrait reference. Extreme close-up on Grandpa's face — one eye opening slowly, just a slit, the pupil adjusting in the orange-red light flooding the room. Eyebrow lifting with zero urgency. Wrinkles deep and photorealistic, 8K pore and texture detail on aged skin. One corner of mouth pulling down in mild annoyance. The orange glow from Kid's eruption reflects across one half of his weathered face. Absolutely unbothered expression."
+    },
+    {
+      "number": 15,
+      "scene_title": "Grandpa Shuffles Over",
+      "characters_in_frame": ["Grandpa", "Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — identical to their approved portrait reference. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Wide shot of the living room — Grandpa shuffling slowly in rubber slippers across the tile floor toward the drawer unit, completely unhurried posture, hands clasped behind back. In the background, Kid crumpled on the floor looking wrecked, face still flushed red, hair disheveled, steam still wisping from head. The contrast between Grandpa's total calm and Kid's destruction is the visual punchline. Warm amber light restored with fading orange tint."
+    },
+    {
+      "number": 16,
+      "scene_title": "Grandpa Reaches In",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": true,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — identical to their approved portrait reference. Close-medium shot on Grandpa's weathered hand reaching calmly into the open drawer and lifting out the Karamucho 88g black matte bag — packaging clearly showing yellow カラムチョ katakana, red กรามโจ Thai text, KOIKEYA logo top-center, red chilli burst graphic. His thick-knuckled fingers grip the bag with practiced familiarity. Expression completely neutral, no sense of ceremony, just a man getting his snack. Warm side-lighting. Shallow depth of field, bag and hand sharp, drawer in slight blur."
+    },
+    {
+      "number": 17,
+      "scene_title": "Grandpa Eats — Zero Reaction",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — identical to their approved portrait reference. Extreme close-up on Grandpa's face mid-chew — jaw working methodically, no tears, no redness, no steam, zero sweat. One eyelid slightly drooping in mild boredom. A single crumb at the corner of his mouth. Face completely, devastatingly unbothered — the same stillness as before he ate anything. This is the punchline: complete absence of reaction. Ultra-realistic skin texture, deep wrinkle detail. Warm tungsten key light."
+    },
+    {
+      "number": 18,
+      "scene_title": "The Legendary Shrug",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": true,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Grandpa maintaining exact appearance — round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — identical to their approved portrait reference. Grandpa standing, holding the Karamucho 88g bag tucked under his arm — black matte packaging with yellow カラムチョ katakana and red กรามโจ Thai text clearly visible. One hand held palm-up in a slow, absolute shrug — the universal gesture of 'no big deal.' Expression: mild curiosity at best. He turns slightly away from camera, heading back to his rattan chair. Medium shot, Grandpa three-quarter facing camera. Warm amber living room light. This is dignity."
+    },
+    {
+      "number": 19,
+      "scene_title": "Kid Watches in Awe",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. with Kid maintaining exact appearance — warm brown skin, bright wide dark eyes, short black hair, chubby cheeks, red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet, chubby fingers, dramatically expressive eyebrows — identical to their approved portrait reference. Kid sitting on the floor, hair still partially standing up, face still slightly flushed, watching Grandpa shuffle back to his chair. Expression: pure reverence — mouth hanging open, eyes enormous, eyebrows as high as they can go. A single last tear drying on one cheek. Chubby fingers pressed to both cheeks in disbelief. The dawning realization spreading across face — followed by the slow, inevitable return of a scheming grin forming at the corner of mouth. Medium shot. Warm amber room light. Grandpa blurred in background, sitting back down."
+    },
+    {
+      "number": 20,
+      "scene_title": "Product Hero Shot",
+      "characters_in_frame": [],
+      "needs_product_ref": true,
+      "prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. Clean product hero shot. Karamucho 88g potato chip bag floating in center frame against pure matte black background — black matte packaging with bold yellow カラムチョ katakana text, large red กรามโจ Thai typography with yellow outline, KOIKEYA hexagonal logo top-center in white, green burst graphic with รสช็อตชิลลี่ Hot Chilli text lower-right with red chilli illustration, crinkle chip scattered around bag catching warm golden key light. Dramatic product photography lighting: single strong warm overhead key light casting sharp shadow below, orange-red accent edge light on one side suggesting heat and fire energy. Package rotated 5 degrees, floating slightly above surface. Thai text overlay concept area at bottom: เผ็ดแบบนี้...สำหรับคนกล้า. Film-grade warm-to-deep-dark gradient background. 9:16 vertical format, package centered upper two-thirds."
+    }
+  ]
+}

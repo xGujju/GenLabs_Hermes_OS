@@ -1,0 +1,27 @@
+{
+  "commercial_id": "COMM-20260405-010",
+  "date": "2026-04-05",
+  "product_name": "Crimson Bandage Midi Dress",
+  "concept": "Versace-style editorial fashion film — 20 slow-motion close-up shots of the crimson bandage midi dress. Grand salon ballroom corridor. One character. Zero narrative. Pure editorial obsession with fabric, skin, light, and movement.",
+  "animation_style": "hyperrealistic",
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Dress_003/Dress_reference.png",
+  "style_anchor": "Hyperrealistic editorial fashion photography — photorealistic, ultra-sharp, cinematic color grading. Shot on Hasselblad H6D. Shallow depth of field. Versace campaign editorial energy.",
+  "character_roster": [
+    {
+      "name": "woman_ref",
+      "character_ref_url": "https://pub-f86954c89df84081b6d7d4172a29b6e9.r2.dev/commercials/COMM-20260405-009/refs/character-ref.png",
+      "description": "Thai woman, late 20s, black hair in sleek updo, sharp features, dark dramatic lip — deep burgundy-brown. Heavy black liner extending at outer corner. Confident, powerful, commanding presence.",
+      "costume": "Deep crimson bandage midi dress — horizontal stripe banding from bust to hem, sweetheart neckline, structured corset bodice, thigh slit, nude stiletto heels."
+    }
+  ],
+  "location": {
+    "name": "Grand salon corridor",
+    "description": "European palazzo grand salon — black high-gloss marble floor with mirror reflection quality, warm golden chandeliers in deep background bokeh, dark ambient depth, blurred elegant crowd far behind. Rich, opulent, cinematic dark atmosphere.",
+    "locked": true
+  },
+  "creative_direction": "Versace editorial fashion film. 20 close-up shots. Slow motion feel throughout. Shallow depth of field. Dark golden palette — warm chandelier amber against rich crimson dress on black marble. Every frame is a close-up obsession with fabric, skin, detail, movement.",
+  "aspect_ratio": "9:16",
+  "logo_mode": "logo-added-in-post",
+  "text_mode": "no-text-in-image"
+}

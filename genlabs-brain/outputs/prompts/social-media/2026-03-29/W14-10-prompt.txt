@@ -1,0 +1,12 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A dramatic split-frame composition divided by an explosive 3D lightning bolt energy divider cutting vertically through center-frame with blinding volumetric orange-white emission and subsurface bloom. Left half: warm hazy volumetric fog atmosphere tinted #f5e6d0, containing a physical photography studio setup — camera on tripod, softbox lights, a fashion clothing item (Thai streetwear jacket) draped on a mannequin, scattered invoices. A massive 3D-extruded price tag reads "5,000/set" in heavy white typography floating above the scene. Right half: ultra-sleek hyper-reflective dark tech 3D space #0b0f1a with intense #ff6a00 subsurface glow, containing the same jacket product elevated on a glowing octagonal podium, surrounded by 10 cascading glassmorphic 3D output cards fanning outward with kinetic depth showing different fashion photography angles. A massive 3D-extruded price reads "99 = 10 images" in bold white with orange rim glow. Background transitions from warm beige left to deep void #05070d right.
+
+CRITICAL TEXT RULES — render these exact Thai strings, no rewrites:
+- TOP TITLE: "จ้างช่างถ่าย หรือ GenLabs?" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, physical 3D typographic presence, white #ffffff, upper frame centered, text in protected dark zone with micro-shadow
+- LEFT PRICE: "฿5,000/เซ็ต" — massive 3D-extruded editorial slab typography, white with dark shadow, center-left zone
+- RIGHT PRICE: "฿99 = 10 ภาพ" — massive 3D-extruded editorial slab typography, white with #ff6a00 orange rim lighting and glow halo, center-right zone
+- LEFT LABEL: "จ้างช่างถ่ายเสื้อผ้า" — medium weight white text, left zone lower area
+- RIGHT LABEL: "GenLabs AI" — bold white text with orange underglow, right zone lower area
+- BOTTOM CTA: "เลือกเอา" — bold white text, bottom-center, floating in physical Z-space
+
+STYLE: cinematic 3D split comparison, explosive lightning energy divider, volumetric before-after contrast, glassmorphic output cascade, physically based rendering
+COLORS: Left #f5e6d0 warm fog, Right #0b0f1a dark tech void, #05070d deep edges, #ff6a00 primary glow and lightning core, #ff7a1a warm accent, #ffffff all text

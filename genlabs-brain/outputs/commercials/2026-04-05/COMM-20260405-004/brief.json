@@ -1,0 +1,39 @@
+{
+  "commercial_id": "COMM-20260405-004",
+  "product_name": "Suay Burgundy Structured Corset Midi Dress",
+  "description": "Deep burgundy wine-red structured corset midi dress — sweetheart neckline, wide structured velvet straps, boned corset bodice with visible ribbing, horizontal tulle and mesh stripe banding, body-hugging midi silhouette ending mid-calf",
+  "benefits": "Architectural corset structure, tactile tulle stripe detailing, deep burgundy — the dress that commands every room",
+  "audience": "Thai women 25–40, luxury fashion, high society events, galas, premium occasions",
+  "concept": "Icon Entrance — a Thai woman in the Suay burgundy corset dress arrives at a grand gala. The dress is introduced first: ECU texture shots, fabric, structure. Then she is revealed. Then she enters the ballroom. She owns every frame, every room, every eye.",
+  "animation_style": "photorealistic",
+  "style_anchor": "Photorealistic fashion editorial — Hasselblad medium format aesthetic, Vogue Thailand meets Versace campaign, dramatic chiaroscuro, deep burgundy and warm gold palette",
+  "character_roster": [
+    {
+      "name": "Suay",
+      "role": "protagonist",
+      "age_build": "Thai woman, late 20s, slender fashion model proportions, tall posture",
+      "face_hair": "fair ivory-warm Thai skin, long dark hair in sleek architectural gala updo with soft face-framing tendrils",
+      "clothing": "Deep burgundy structured corset midi dress, strappy gold stilettos, thin gold drop earrings",
+      "distinctive": "Deep burgundy-crimson lip matching the dress exactly, heavy sculpted cheekbones, dramatic smoky eye with precision liner, cold untouchable expression — zero smile throughout",
+      "character_ref_url": "https://pub-f86954c89df84081b6d7d4172a29b6e9.r2.dev/social-media/images/2026-04-05/fashion/SUAY-CHAR-REF-9x16-v2.png"
+    }
+  ],
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Dress_003/Dress_reference.png",
+  "product_analysis": {
+    "product_name": "Suay Burgundy Structured Corset Midi Dress",
+    "product_category": "fashion",
+    "product_type": "evening dress, gala dress, formal wear",
+    "core_benefit": "Command every room in a dress as structured and powerful as you are",
+    "selling_angles": [
+      "Architectural corset boning — not just a dress, a silhouette",
+      "Horizontal tulle stripe detailing — tactile beauty that photographs like art",
+      "Deep burgundy — the colour of confidence and authority"
+    ],
+    "pain_solved": "Finding a dress that makes you feel as powerful as you look",
+    "target_emotion": "Effortless power, untouchable elegance, magnetic confidence",
+    "tone_direction": "Cold luxury. Aspirational. Understated power. Not warm — iconic.",
+    "commercial_hook": "บางชุด... ไม่ได้แค่ใส่"
+  },
+  "date": "2026-04-05"
+}

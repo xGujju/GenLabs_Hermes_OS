@@ -1,0 +1,48 @@
+{
+  "commercial_id": "COMM-20260405-007",
+  "product_name": "Karamucho กรามโจ รสช็อตชิลลี่ 88g",
+  "description": "Koikeya hot chilli potato chips 88g. Bold black matte packaging, red and yellow Japanese-Thai typography, カラムチョ katakana branding, red chilli burst graphic lower-right, cartoon grandpa mascot on bag, Koikeya logo top-center.",
+  "benefits": "เผ็ดเข้มข้น มันส์เต็มรส — intense hot chilli flavor, satisfying crunch, addictive bold taste, Japanese-Thai fusion snack",
+  "audience": "Thai snack lovers aged 8-35, Gen Z and millennial consumers, families, anyone who loves bold spicy flavors",
+  "concept": "Thai slapstick comedy. A chubby Thai boy (5-7yo) waits for grandpa to fall asleep, then sneaks into his sacred chip drawer and steals one Karamucho chip. First bite triggers a massive CGI spice eruption — tears, steam, levitation, the works. Grandpa wakes up, shuffles over unbothered, takes the bag back, eats one chip with zero reaction, shrugs, goes back to bed. Kid watches in awe. Kid's scheming grin returns at the end.",
+  "animation_style": "hyperrealistic",
+  "style_anchor": "Hyperrealistic cinematic render — photorealistic quality indistinguishable from film photography, 8K natural skin texture with visible pores and surface imperfections on all characters regardless of age, film-grade color grading, volumetric lighting, no CGI skin smoothing, no subsurface glow sheen, no polished VFX render finish, no cartoon, no animation, no illustrated style",
+  "character_roster": [
+    {
+      "name": "Grandpa",
+      "role": "supporting",
+      "age_build": "Thai elderly man, early 70s, slightly round build",
+      "face_hair": "round wrinkled face, warm brown weathered skin, short white hair",
+      "clothing": "white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers",
+      "distinctive": "thick black-rimmed reading glasses pushed up onto forehead above the eyebrows, not on the nose",
+      "portrait_prompt": "Photoreal cinematic VFX render — Unreal Engine 5 photorealistic quality, 8K subsurface skin detail, film-grade color grading, volumetric lighting, no cartoon, no animation, no illustrated style. Full-body character portrait, 9:16 vertical framing, clean neutral dark studio background, soft even frontal lighting. Thai elderly man, early 70s, slightly round build. Round wrinkled face, warm brown weathered skin, short white hair, wearing white sleeveless undershirt (เสื้อกล้าม), green-brown plaid wide-leg shorts (กางเกงขาก๊วย), worn open-toe rubber slippers. Thick black-rimmed reading glasses pushed up onto forehead above the eyebrows, not on the nose. Standing facing camera directly, neutral expression, arms relaxed at sides. Full body visible from head to toe. All clothing details and facial features clearly visible. Character visual reference sheet."
+    },
+    {
+      "name": "Kid",
+      "role": "protagonist",
+      "age_build": "Thai boy, chubby build, round face, short stature",
+      "face_hair": "warm brown skin, bright wide dark eyes, short black hair, chubby cheeks",
+      "clothing": "red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet",
+      "distinctive": "chubby fingers, dramatically expressive eyebrows",
+      "portrait_prompt": "Hyperrealistic cinematic render — photorealistic quality indistinguishable from film photography, 8K natural skin texture with visible pores and surface imperfections on all characters regardless of age, film-grade color grading, volumetric lighting, no CGI skin smoothing, no subsurface glow sheen, no polished VFX render finish, no cartoon, no animation, no illustrated style. Full-body character portrait, 9:16 vertical framing, clean neutral dark studio background, soft even frontal lighting. Thai boy, chubby build, round face, short stature. Warm brown skin with natural visible pores on chubby cheeks, natural warm skin tone variation, slight natural redness on cheekbones, no CGI skin smoothing, no subsurface glow, no polished render finish — raw natural skin texture. Bright wide dark eyes, short black hair, chubby cheeks, chubby fingers, dramatically expressive eyebrows. Wearing red t-shirt with yellow superhero shield logo and blue cape graphic (comic book style print), elastic-waist navy blue shorts, bare feet. Standing facing camera directly, neutral expression, arms relaxed at sides. Full body visible from head to toe. All clothing details and facial features clearly visible. Character visual reference sheet."
+    }
+  ],
+  "language": "th",
+  "product_ref_local": "outputs/commercials/2026-04-04/COMM-20260404-_Chips_001/Product_Chips.png",
+  "product_analysis": {
+    "product_name": "Karamucho กรามโจ รสช็อตชิลลี่",
+    "product_category": "snack",
+    "product_type": "potato chips",
+    "core_benefit": "เผ็ดเข้มข้น มันส์เต็มรส — intense hot chilli heat that erupts on the first bite",
+    "selling_angles": [
+      "Bold Japanese-Thai fusion flavor — กรามโจจาก KOIKEYA สูตรต้นตำรับ",
+      "Extreme heat that builds with every crunch — not just spicy, devastating",
+      "88g of addictive hot chilli potato chips that nobody can eat just one"
+    ],
+    "pain_solved": "Boring snacks that don't deliver real heat or excitement",
+    "target_emotion": "thrilling indulgence — the dangerous pleasure of something too good to stop eating",
+    "tone_direction": "slapstick comedy with appetite-driven warmth — the heat is the hero, humor makes it shareable",
+    "commercial_hook": "เผ็ดแบบนี้...ห้ามกิน!"
+  },
+  "date": "2026-04-05"
+}

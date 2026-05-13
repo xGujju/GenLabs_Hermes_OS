@@ -1,0 +1,164 @@
+{
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Grandpa's Kingdom",
+      "character": "grandpa_ref",
+      "needs_character_ref": false,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI with subsurface scattering and film-quality lighting. CHARACTER REFERENCE FRAME — GRANDPA: Thai elderly man, early 70s, warm medium-brown skin, round chubby face, thinning white hair, plump stocky build. COSTUME LOCKED: white sleeveless undershirt (เสื้อกล้าม), plaid cotton shorts in blue-grey, dark navy rubber slippers, reading glasses pushed up on his forehead. This frame establishes the grandpa character — all future grandpa frames must match this exactly. Warm Thai living room interior at night, 9:16 vertical frame. Grandpa sleeps deeply in a worn rattan armchair, mouth slightly open, belly rising and falling with slow snoring breaths. Warm amber incandescent light from a single floor lamp casts long shadows across teak wood floors. A small wooden bedside drawer sits beside the chair — slightly ajar, glowing with a faint warm light from within. Remote control on the armrest, half-drunk glass of water on the floor. Photorealistic skin texture, fabric wrinkle simulation, cinematic depth of field — camera low, tilted upward establishing grandpa as king of his domain."
+    },
+    {
+      "number": 2,
+      "scene_title": "The Sacred Drawer",
+      "character": "none",
+      "needs_character_ref": false,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. Extreme close-up macro shot, 9:16 vertical frame. The wooden drawer is slightly open, seen from slightly above looking in. Inside, a bag of Koikeya Karamucho Hot Chilli chips sits like a sacred object — bold black packaging with large yellow and red Japanese-Thai typography, red chilli burst graphic lower-right, cartoon grandpa mascot on bag, Koikeya logo at top, 'รสช็อตชิลลี่ Hot Chilli' label, 88g printed bottom-left. Warm amber light catches the matte plastic packaging, subtle specular highlights along the edges. Dust particles float in the beam of light. The composition feels like a treasure vault. Cinematic macro lens, razor-sharp focus on the packaging, shallow depth of field blurring the drawer edges."
+    },
+    {
+      "number": 3,
+      "scene_title": "The Kid Appears",
+      "character": "kid_ref",
+      "needs_character_ref": false,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI with subsurface scattering and film-quality lighting. CHARACTER REFERENCE FRAME — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, bright wide brown eyes, naturally plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt with bright multicolor print, elastic-waist shorts in dark blue-grey, bare feet with rounded toes. This frame establishes the kid character — all future kid frames must match this exactly. The Thai child peeks around a doorframe from the dark hallway into the warm living room. Only half the face visible around the door edge. Eyes are locked directly on the wooden drawer across the room. A tiny slow grin spreads across those chubby cheeks — pure scheming innocence. The hallway behind is dark; the living room glows warm amber. Photorealistic child skin texture, subsurface scattering, fine hair strands. Cinematic lighting with rim light catching the edge of the child's face."
+    },
+    {
+      "number": 4,
+      "scene_title": "The Plan",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, bright brown eyes, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt with bright print, elastic-waist dark blue-grey shorts, bare feet. Maintain this exact character from the reference image. 9:16 vertical frame, tall composition. The Thai kid stands in the doorway doing a classic reconnaissance scan — eyes dart left to sleeping grandpa, then right to the glowing drawer, then back to grandpa. Decision lands on the face. The kid raises one tiny bare foot and begins to tiptoe forward. Seen from slightly behind and above, making the child look small in the tall vertical frame. The glow of the drawer pulls the eye like a beacon. Photorealistic movement-implied pose, warm Thai interior lighting, teak floor."
+    },
+    {
+      "number": 5,
+      "scene_title": "Mission Tiptoe",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt, dark blue-grey elastic shorts, bare feet with smooth brown skin and rounded toes. Maintain this exact character from the reference image. 9:16 vertical frame, extreme low angle from floor level. The Thai kid's bare feet dominate the foreground — tiny chubby toes, smooth brown skin, stepping in exaggerated slow-motion tiptoe across the teak floor. Each foot placement deliberate and dramatic, like a tiny special forces operative. In middle ground, grandpa's navy rubber slippers rest beside the chair leg. Grandpa's sleeping form visible in blurred background. Absurdly cinematic framing for a 6-year-old stealing chips. Warm amber light, photorealistic floor grain."
+    },
+    {
+      "number": 6,
+      "scene_title": "The Hand Reaches In",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, bright brown eyes. COSTUME LOCKED: colorful cartoon graphic t-shirt, dark shorts. Maintain this exact character from the reference image. 9:16 vertical frame split composition. Top half: kid's face in extreme close-up — eyes wide with concentration, biting lower lip, brow furrowed. Bottom half: tiny chubby brown hand hovering millimeters above the Koikeya Karamucho Hot Chilli bag (black packaging, yellow/red Japanese-Thai typography, Koikeya logo, chilli burst graphic, 88g). Hand trembles slightly. Bag crinkles minutely. Kid's eyes flick upward toward grandpa. Single bead of sweat on the child's temple. Cinematic tension lighting — warm amber from room, cool moonlight from window. Photorealistic hand skin detail, tiny fingernails, knuckle creases."
+    },
+    {
+      "number": 7,
+      "scene_title": "Chip Secured",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, bright brown eyes, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt, dark blue-grey elastic shorts. Maintain this exact character from the reference image. 9:16 vertical frame, low angle looking up. The Thai kid stands triumphant, holding a single Karamucho chip raised toward a window where pale moonlight streams through. Chip is backlit — ridged surface and deep orange-red chilli coating glowing like a jewel. Kid's face below: eyes gleaming, triumphant smile, chubby cheeks puffed with victory. One arm raised high, other hand on hip. Like a tiny warrior holding a trophy. The moonlight creates dramatic god-rays. Photorealistic chip texture — ridged potato, matte chilli powder coating."
+    },
+    {
+      "number": 8,
+      "scene_title": "First Bite Decision",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, bright brown eyes, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt. Maintain this exact character from the reference image. 9:16 vertical frame. Extreme close-up on the Thai kid's face — the chip held at mouth level, almost touching lips. Absolute confidence, zero awareness of what's about to happen. Mouth slightly open in readiness. Eyes bright and fearless. The last moment of innocence. Shallow depth of field — chip slightly soft, face razor-sharp. Photorealistic skin: pores, subtle cheek flush, fine baby hairs at the temple. Warm amber room light from the side, moonlight rim from behind."
+    },
+    {
+      "number": 9,
+      "scene_title": "Contact",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. Maintain this exact character from the reference image. 9:16 vertical frame. The chip meets the kid's tongue — extreme close-up capturing the exact moment of contact. One frame of absolute stillness — expression neutral, confident. Then: eyes begin to widen very slightly. Pupils dilate almost imperceptibly. Corners of mouth twitch. Something is beginning. Photorealistic tongue texture, detailed chilli powder particles on chip surface, subsurface scattering on lips. Ultra-sharp focus, dramatic rim lighting. The pivot point — before and after exist on either side of this single image."
+    },
+    {
+      "number": 10,
+      "scene_title": "The Awakening",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. Maintain this exact character from the reference image. 9:16 vertical frame, tight face close-up. The heat is registering. Eyebrows shoot upward like spring-launched. Eyes go completely round — whites visible all the way around the irises. Chubby cheeks flush the faintest pink. Pupils blown wide. Mouth forms a perfect silent 'O'. Background shimmers very slightly with heat distortion waves. Cinematic color grade shifts warmer. Photorealistic Thai child facial expression — every micro-muscle visible. The child looks genuinely surprised by their own face. Ultra-detailed skin, pore-level realism."
+    },
+    {
+      "number": 11,
+      "scene_title": "First Wave",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. Maintain this exact character from the reference image. 9:16 vertical frame. The first spice wave hits. The kid's head snaps backward slightly. Tiny hands shoot up to cover chubby cheeks — fingers spread wide in shock. Eyes stream with spice-reaction moisture — small droplets catching the light in slow arcs. Mouth stretches open in a wide surprised gasp. Background heat distortion intensifies — visible shimmer radiating outward from the child's body like a heat aura. Cheeks are now visibly flushed red. Hair begins to separate and lift at roots. Photorealistic skin flush, subsurface scattering, cinematic motion blur on hands. High drama — body in full alarm mode."
+    },
+    {
+      "number": 12,
+      "scene_title": "The Steam",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt. Maintain this exact character from the reference image. 9:16 vertical frame. CGI steam erupts from both of the Thai kid's ears simultaneously — thick cartoon-scale steam clouds rendered in photorealistic volumetric simulation, curling upward in dramatic plumes. The kid's hair is now fully frizzing outward in all directions — each individual strand simulated with physics, standing on end. Face is deep red. Expression: pure betrayal — eyebrows knitted inward, mouth pulled down, eyes squinting. The scene is both realistic and absurd — gold standard of Thai commercial comedy. Warm amber light catches the steam clouds from below. Cinematic volumetric lighting on steam."
+    },
+    {
+      "number": 13,
+      "scene_title": "Full Eruption",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt, dark shorts. Maintain this exact character from the reference image. 9:16 vertical WIDE SHOT — full living room visible. The Thai kid stands at the CENTER of a massive CGI spice explosion. Enormous red and orange particle bursts radiate outward from the child in all directions like a detonation. The teak floorboards crack visibly beneath tiny bare feet. Rattan furniture shakes and tilts away from the blast. Remote control flies off grandpa's armrest. Ceiling fan spins wildly out of control. The Thai kid's body is the epicenter — clothes rippling, hair horizontal from force, chubby cheeks puffed to cartoon proportions, feet briefly lifting off the floor. Maximum Thai slapstick CGI scale. Cinematic wide angle, dramatic upward lighting from explosion particles below."
+    },
+    {
+      "number": 14,
+      "scene_title": "The Meltdown",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt. Maintain this exact character from the reference image. 9:16 vertical frame, close-up. Full meltdown in progress — face is tomato-red with photorealistic skin flush. Spice-reaction moisture streams down both chubby cheeks in rivulets, catching amber light. Hair fully vertical and frizzed like a dandelion struck by lightning — every strand individually rendered. Chubby cheeks puffed to maximum capacity, round and shiny. Mouth wide open, panting from heat. And yet — the Thai kid is STILL CHEWING. Cannot stop. One chubby hand still holds the second half of the chip. Expression: agony and ecstasy simultaneously. This is the Thai commercial money shot — exaggerated past reality into comedy gold. Pore-level skin detail, strand-by-strand hair physics."
+    },
+    {
+      "number": 15,
+      "scene_title": "The Shockwave Hits",
+      "character": "grandpa",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — GRANDPA: Thai elderly man, early 70s, warm medium-brown skin, round chubby face, thinning white hair, plump build. COSTUME LOCKED: white sleeveless undershirt (เสื้อกล้าม), plaid blue-grey cotton shorts, dark navy rubber slippers, reading glasses pushed up on forehead. Maintain this exact character from the reference image. 9:16 vertical frame. The grandpa sits in his rattan chair, still in sleeping position — but the shockwave from the kid's eruption has reached him. His reading glasses have rattled forward, now dangling crookedly on his nose. White hair slightly displaced. One rubber slipper has moved an inch. One eyelid — just one — begins to rise with the slowest, most reluctant awakening. Warm amber light now tinged with faint orange-red glow reflecting off walls from the explosion behind him. Rattan chair has wobbled slightly. Photorealistic aged Thai face, wrinkle simulation, subsurface scattering."
+    },
+    {
+      "number": 16,
+      "scene_title": "Grandpa Sees Everything",
+      "character": "grandpa",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — GRANDPA: Thai elderly man, early 70s, warm medium-brown skin, round chubby face, thinning white hair, plump build. COSTUME LOCKED: white sleeveless undershirt (เสื้อกล้าม), plaid blue-grey cotton shorts, reading glasses now dangling on nose. Maintain this exact character from the reference image. 9:16 vertical frame. Grandpa's face in close-up — half-awake. One eye fully open, sharp and alert. The other eye still drooping. The open eye moves in a slow methodical triangle: looks at the glowing red kid — looks at the open wooden drawer — looks back at the kid. Three beats. A complete criminal investigation in three eye movements. Expression: absolute comprehension, zero surprise, zero alarm, zero intention to do anything dramatic. The grandpa of infinite patience and maximum unbotheredness. Photorealistic aged Thai skin, deep wrinkles, white stubble, mixed amber and orange-glow lighting."
+    },
+    {
+      "number": 17,
+      "scene_title": "The Walk of Unbothered",
+      "character": "both",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — GRANDPA: Thai elderly man, early 70s, warm medium-brown skin, round chubby face, white hair, plump build. COSTUME LOCKED: white เสื้อกล้าม undershirt, plaid blue-grey shorts, dark navy rubber slippers, glasses on forehead. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair. COSTUME LOCKED: colorful cartoon graphic t-shirt, dark shorts, bare feet. Maintain both characters exactly from reference images. 9:16 vertical WIDE SHOT capturing both characters. Grandpa has risen from his chair and shuffles across the teak floor toward the drawer — slightly hunched, hands behind back, completely unhurried. Rubber slippers dragging. The Thai kid stands beside the drawer — still bright red, steam wisping from ears, hair a disaster zone, eyes streaming — watching grandpa approach. Grandpa does not look at the kid. Focused only on the drawer. The contrast between kid's chaos and grandpa's tranquility IS the joke."
+    },
+    {
+      "number": 18,
+      "scene_title": "One Chip, No Drama",
+      "character": "grandpa",
+      "needs_character_ref": true,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — GRANDPA: Thai elderly man, early 70s, warm medium-brown skin, round chubby face, thinning white hair, plump build. COSTUME LOCKED: white sleeveless undershirt (เสื้อกล้าม), plaid blue-grey shorts, dark navy rubber slippers, reading glasses on forehead. Maintain this exact character from the reference image. 9:16 vertical frame. Grandpa stands at the drawer. Reaches in and retrieves the Koikeya Karamucho bag (black packaging, yellow/red Japanese-Thai typography, Koikeya logo, chilli burst graphic, 88g). Pulls out exactly one chip between thick weathered Thai fingers. Holds it up briefly — no ceremony. Pops the chip into his mouth. Chews. Three slow chews. Swallows. Face: completely flat. Eyes: half-closed with sleepiness. Zero reaction to the heat that destroyed the kid. Does not look at the kid once. Closes drawer. Turns to shuffle back. Photorealistic aged hand detail, chip texture, matte packaging material. Comedy lives in the absolute absence of drama."
+    },
+    {
+      "number": 19,
+      "scene_title": "The Stare",
+      "character": "kid",
+      "needs_character_ref": true,
+      "needs_product_ref": false,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. CHARACTER LOCK — KID: Thai child, 5-7 years old, chubby round face, warm medium-brown skin, short straight black hair, plump cheeks. COSTUME LOCKED: colorful cartoon graphic t-shirt, dark shorts, bare feet. Maintain this exact character from the reference image. 9:16 vertical frame. The Thai kid sits cross-legged on the teak floor — deflated, still faintly red, a few last wisps of steam from the ears. Watches grandpa's rubber-slippered feet shuffle around the corner and disappear. Silence. Looks down at their own empty hand. Looks up toward where grandpa went. Looks at the wooden drawer. A long beat. Then — at the very corner of the mouth — the tiniest grin begins to form. The same scheming grin from the beginning. This kid is absolutely going to try again. Living room still slightly wrecked in the background. Photorealistic child expression, subtle microexpression of renewed determination rising through exhaustion."
+    },
+    {
+      "number": 20,
+      "scene_title": "Product Hero Shot",
+      "character": "none",
+      "needs_character_ref": false,
+      "needs_product_ref": true,
+      "prompt": "STYLE LOCK: Hyperrealistic CGI photorealistic 3D rendering with cinematic color grading — NOT photography, NOT live-action, rendered 3D CGI. 9:16 vertical frame, centered product hero shot. The Koikeya Karamucho Hot Chilli bag (black packaging, large yellow and red Japanese-Thai typography, red chilli burst graphic lower-right, cartoon grandpa mascot, Koikeya logo top-center, 'รสช็อตชิลลี่ Hot Chilli' label, 88g bottom-left) sits centered on the wooden drawer in the warm Thai home. Perfectly lit from above and slightly right — warm amber key light with cool rim light, premium product photography feel. Matte plastic material with realistic specular highlights along typography edges. A few Karamucho chips scattered artfully around the base — ridged, golden-orange, photorealistic texture. Background: warm Thai interior softly out of focus. Text overlay space at top for เผ็ดเต็มๆ มันส์เต็มรส. No characters. Pure product glory."
+    }
+  ]
+}

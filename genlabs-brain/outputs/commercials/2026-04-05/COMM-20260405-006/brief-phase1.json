@@ -1,0 +1,146 @@
+{
+  "commercial_id": "COMM-20260405-006",
+  "style_anchor": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail",
+  "image_prompts": [
+    {
+      "number": 1,
+      "scene_title": "Grandpa asleep — the sacred drawer",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Wide establishing shot, 9:16 vertical framing, warm dim Thai living room at night. Center frame: Thai elderly man, early 70s, slightly round build, round wrinkled face, warm brown weathered skin, short white hair, white sleeveless undershirt, green-brown plaid shorts, worn open-toe rubber slippers, thick black-rimmed reading glasses pushed up onto forehead above the eyebrows — asleep in a worn brown armchair, chest rising and falling slowly. TV glows blue-warm in background. A wooden drawer unit sits left of center in mid-ground — the sacred chip drawer. Soft amber table lamp pools warm light on grandpa. Deep shadow fills the doorway right. Peaceful, still household. Photorealistic Thai home interior, 8K surface texture on fabric and worn furniture."
+    },
+    {
+      "number": 2,
+      "scene_title": "Kid peeks around doorframe",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Medium shot, 9:16 vertical framing, doorframe composition. Left edge of frame: Thai boy, 5-7 years old, chubby cheeks, round face, warm brown skin, bright wide dark eyes, short black hair, red t-shirt with yellow superhero shield logo and blue cape graphic bold comic book style print, elastic-waist navy blue shorts, bare feet — peering one eye and half face around a doorframe. Expression: calculated scheming, eyebrow arched, wide eye scanning the room. Background: warm-lit living room with sleeping grandpa in armchair, chip drawer visible. Cool shadow on kid's side of doorframe, warm amber light spills into the frame from the living room. Classic thriller composition — half in shadow, half in light. Chubby fingers grip the door edge."
+    },
+    {
+      "number": 3,
+      "scene_title": "Kid's POV — grandpa fully asleep",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Close-up POV shot from kid's low perspective looking across the room at grandpa's face, 9:16 vertical framing. Grandpa fills upper two-thirds of frame: Thai elderly man, round wrinkled face, warm brown weathered skin, short white hair, thick black-rimmed reading glasses pushed up onto forehead, mouth slightly open, snoring. Drool at corner of mouth. Chest heaving slowly. Kid's chubby fingers grip doorframe at bottom edge of frame for scale. Expression reads: deeply, vulnerably asleep. Soft blue-white TV glow washes grandpa's sleeping face. 8K macro skin detail — nostril hair, deep wrinkles, weathered texture. Total comedic vulnerability."
+    },
+    {
+      "number": 4,
+      "scene_title": "Kid tiptoes across living room",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Full body shot, slight top-down angle, 9:16 vertical framing. Thai boy, 5-7 years old, chubby cheeks, round face, warm brown skin, short black hair, red superhero t-shirt, navy blue shorts, bare feet — mid-tiptoe crossing the living room floor toward the chip drawer. Arms spread wide for balance. Every muscle exaggerated in comedic slow-motion concentration. Expression: intense focus, eyebrows furrowed. Grandpa's armchair lower-left corner — back turned, still asleep. Wooden drawer unit ahead right. Warm amber floor lamp casts long dramatic shadow behind the kid on polished floor tiles. Heist energy — one careful step at a time. 8K detail on bare feet, tile texture, fabric wrinkles."
+    },
+    {
+      "number": 5,
+      "scene_title": "Drawer opens — Karamucho bag revealed",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Medium close-up, 9:16 vertical framing. Kid's chubby hands slowly pulling open a wooden drawer from above. Inside the drawer: Karamucho chip bag — bold black matte packaging, red and yellow Japanese-Thai typography, カラムチョ katakana branding, red chilli burst graphic lower-right, cartoon grandpa mascot printed on bag, Koikeya logo top-center — illuminated by a dramatic soft spotlight as if it were treasure being revealed. Kid's face peers over the top of the drawer frame — eyes going wide, mouth forming a silent 'O'. Warm reverent golden glow on the chip bag. Cinematic reveal composition with vignette. The bag is the hero of this frame. Reference the provided product image for accurate bag design. This is a product reference frame."
+    },
+    {
+      "number": 6,
+      "scene_title": "Kid's eyes wide — bag reflected in corneas",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Extreme close-up, 9:16 vertical framing. Thai boy's face in macro — chubby cheeks, warm brown skin, both eyes filling the upper frame. Eyes wide open in awe, bright wide dark eyes — tiny reflection of the Karamucho chip bag's black-and-red packaging visible in each cornea like a mirror. Dramatically arched eyebrows. Lower frame: tip of nose, soft chubby cheeks. Background: blurred warm amber bokeh. Expression: pure covetous wonder. 8K macro detail on eyelashes, iris texture, skin pores, pupil reflections. Cinematic macro lens depth-of-field. The bag reflection in the cornea should show black packaging and red/yellow text. This is a product reference frame."
+    },
+    {
+      "number": 7,
+      "scene_title": "Kid pinches one chip — surgical precision",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Macro close-up, 9:16 vertical framing. Two chubby child fingers — thumb and index — pinching a single Karamucho potato chip with surgical precision. Chip detail: golden-brown crinkle-cut texture, red hot chilli dust coating the surface, catching warm golden light. Kid's chubby hand slightly trembling with concentration. Karamucho bag blurred in background — black matte packaging, red and yellow branding, カラムチョ katakana text. Warm golden spotlight on the chip as if it's precious. Ultra-sharp 8K detail on chip texture, crinkle ridges, red chilli dust micro-particles, chubby finger skin. The chip is the hero. Reverent, micro-scale heist energy. Reference provided product image for bag in background. This is a product reference frame."
+    },
+    {
+      "number": 8,
+      "scene_title": "Kid closes drawer — backs away with chip",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Medium shot, 9:16 vertical framing. Thai boy, 5-7 years old, chubby cheeks, round face, warm brown skin, red superhero t-shirt, navy shorts, bare feet — gently pressing drawer closed with one hand while the other holds the single chip raised above his head triumphantly. Expression: triumphant but terrified — big excited grin, eyes darting toward sleeping grandpa. Grandpa visible blurred in background, still asleep, undisturbed. Kid's body leaning back, one careful backwards step in motion. Amber lamplight on kid. Drawer unit shows Karamucho bag just visible through nearly-closed gap — black matte packaging, reference product image. Classic heist getaway body language. This is a product reference frame."
+    },
+    {
+      "number": 9,
+      "scene_title": "Kid in safe zone — examines chip in light shaft",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Full body medium shot, 9:16 vertical framing. Thai boy, 5-7 years old, chubby cheeks, round face, warm brown skin, red superhero t-shirt, navy shorts, bare feet — standing in a dramatic shaft of moonlight through a window, holding the single Karamucho chip up toward the light with both chubby hands. Examining it like a precious gemstone. Expression: reverent awe and building anticipation, dramatically raised eyebrows, slight smile. Chip glows warm golden in the light shaft — crinkle ridges and red chilli dust visible. Background: living room shadows, grandpa's armchair in deep blur. Quiet, charged moment. The calm before the storm. Reference product image for chip appearance. This is a product reference frame."
+    },
+    {
+      "number": 10,
+      "scene_title": "Kid raises chip to mouth — last moment before bite",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Medium close-up, 9:16 vertical framing. Thai boy's face and raised hand, the chip suspended centimeters from open mouth. Chubby fingers holding chip edge. Mouth wide open, tongue visible, completely ready. Expression: pure excitement and anticipation — wide eyes, raised brows, total commitment to the bite. Time feels suspended. Chip catches warm amber light — visible crinkle surface, red chilli dust particles caught in light. Background: deep bokeh blur of living room shadows. Cinematic dramatic pause composition. The very last calm moment. Eyes and chip in sharp focus, everything else bokeh blur. Reference product image for chip detail. This is a product reference frame."
+    },
+    {
+      "number": 11,
+      "scene_title": "First bite — mid-chomp, crumbs in slow-motion",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Extreme close-up, 9:16 vertical framing. Thai boy's face in mid-bite — teeth breaking through the Karamucho chip in slow-motion. Chip fracturing: realistic crinkle-cut chip breaking, golden crumbs spraying outward in slow-motion arc, red chilli dust micro-particles suspended in air catching amber light. Eyes still squinting with bite effort, not yet registering spice — pure eating intensity face. Cheek muscles engaged. 8K detail on chip fracture lines, crumb physics, chilli dust micro-spray, skin texture. The crunch before the storm. Warm amber light. Ultra-realistic food photography level chip detail in split-second freeze. Reference product image for chip texture and color. This is a product reference frame."
+    },
+    {
+      "number": 12,
+      "scene_title": "Spice hits — tears erupt, steam from ears",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Medium shot, 9:16 vertical framing. Thai boy, 5-7 years old, full face and upper body showing the spice hit reaction. Twin arcs of tears streaming from both eyes in realistic fluid simulation. Thin cartoon-physics steam wisps erupting from both ears. Face turning bright red, heat flush spreading from chin upward. Eyes watering uncontrollably wide. Mouth open, gasping. Chubby fingers clutching both cheeks in horror. Red-orange light tint washes over kid as the spice takes hold. Dramatic but comedic — exaggerated realistic CGI fluid and particle physics. 8K detail on tear droplets, steam wisps, flushing skin texture, wet eyes. Expression: overwhelmed and shocked."
+    },
+    {
+      "number": 13,
+      "scene_title": "Kid levitates off floor — spice launch",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Wide full-body shot, 9:16 vertical framing. Thai boy, 5-7 years old, chubby cheeks, red superhero t-shirt, navy blue shorts, bare feet — levitating 30 to 40 centimeters above the living room floor. Limbs loose and splayed upward from the spice force lift. Tears streaming horizontally from both eyes — levitation effect on tear physics. Steam erupting from both ears and shirt collar. Face pure comedic distress. T-shirt and shorts rippling upward with lift force. Bare feet dangling above floor tile. Warm red-orange spice energy glow beneath him on the floor. Background: living room dim, grandpa still in armchair, deep blur. Realistic CGI cloth and hair physics in lifted state."
+    },
+    {
+      "number": 14,
+      "scene_title": "Full CGI eruption peak — maximum chaos",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Wide dramatic shot, 9:16 vertical framing. Thai boy at maximum levitation height above living room floor — peak chaos frame. Full eruption: massive steam columns rising from both ears, tears arcing in slow-motion streams catching the light, bright red flush consuming entire face, eyes watering completely shut. Floating pose: arms flung fully wide, legs dangling loose, t-shirt ballooning upward, shorts rippling. Red-orange spice energy shockwave visible radiating outward from kid. Living room objects — a cup, a remote — tilted or floating at frame edges from the spice blast radius. Grandpa absolutely immobile in background armchair, totally undisturbed. Epic comedic disaster at maximum intensity."
+    },
+    {
+      "number": 15,
+      "scene_title": "Kid crashes back down — defeated",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Full body medium shot, low camera angle, 9:16 vertical framing. Thai boy just landed on living room floor — seated impact pose, legs splayed outward, chubby hands flat on floor for support. Expression: post-eruption devastation — eyes streaming, nose running, cheeks bright red, mouth open gasping for air. A small realistic puddle of tears on the tile floor beneath both eyes. Hair slightly disheveled from the landing. T-shirt wrinkled and twisted from the adventure. Steam still faintly wisping from ears — fading. Red flush fading to tired pink. Expression: completely broken but alive. Floor-level angle emphasizes scale and defeat. Warm amber household light."
+    },
+    {
+      "number": 16,
+      "scene_title": "Grandpa's one eye opens — unbothered",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Close-up on grandpa's face, 9:16 vertical framing. Thai elderly man, early 70s, round wrinkled face, warm brown weathered skin, short white hair, thick black-rimmed reading glasses pushed up on forehead — one eye opening slowly, heavy-lidded and completely unbothered. Other eye still fully closed. Expression: not alarmed, not concerned — the baseline calm of a man who has seen everything. Blue-white TV light on weathered face. Kid visible as a tiny blurry figure slumped on floor in background, out of focus. One eyebrow barely rises. Zero emotional reaction to the chaos. 8K detail on wrinkle texture, eyelid skin, drooping heavy lid. Understated comedic expression."
+    },
+    {
+      "number": 17,
+      "scene_title": "Grandpa shuffles toward the drawer",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": false,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Full body wide shot, 9:16 vertical framing. Thai elderly man, early 70s, slightly round build, white sleeveless undershirt, green-brown plaid shorts, worn open-toe rubber slippers — shuffling slowly across the living room floor. Slippers making shuffle-drag contact with tile, slight forward lean, arms loosely out for balance. Expression: flat, completely unbothered baseline energy — this is just a man walking in his own house. Thick black-rimmed reading glasses still pushed up on forehead. Kid slumped on floor in foreground looking up, tears still on cheeks. Grandpa heading toward drawer unit in mid-ground. Warm amber lamplight. The slow, unstoppable approach."
+    },
+    {
+      "number": 18,
+      "scene_title": "Grandpa eats chip — zero reaction",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Medium shot, 9:16 vertical framing. Grandpa standing at drawer unit, Karamucho bag open in one hand — bold black matte packaging, red and yellow Japanese-Thai typography, カラムチョ katakana branding, red chilli burst graphic lower-right, cartoon grandpa mascot on bag, Koikeya logo top-center. Other hand lifts a single chip to mouth. Mid-chew. Expression: absolute zero. Flat. No tears, no steam, no redness, no reaction. Just a man eating a chip. Glasses still on forehead. Face completely neutral — the comedy is the total absence of reaction. Background: kid on floor watching in disbelief. Warm light on grandpa. The chip package should match the reference product image precisely. This is a product reference frame."
+    },
+    {
+      "number": 19,
+      "scene_title": "Grandpa shrugs — walks away with bag",
+      "characters_in_frame": ["Grandpa"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Full body medium shot, 9:16 vertical framing. Grandpa mid-shrug — both shoulders raised, arms slightly spread, the universal 'what's the big deal' shrug expression. Karamucho chip bag tucked under one arm — black matte packaging, red/yellow typography, カラムチョ katakana visible. Shuffling back toward armchair direction. Expression: mild puzzlement at absolute most, already forgetting this happened. Slippers shuffling on tile. Kid on floor at bottom frame edge — tiny, devastated, watching from below. Grandpa walks away with the bag like it's nothing. Warm lamplight follows grandpa. Bag under arm is a hero product moment. Classic comedic exit. Reference provided product image for bag design. This is a product reference frame."
+    },
+    {
+      "number": 20,
+      "scene_title": "Kid watches in awe — scheming grin returns",
+      "characters_in_frame": ["Kid"],
+      "needs_product_ref": true,
+      "prompt": "Hyperrealistic CGI — photorealistic 3D rendering, film-grade color grading, volumetric lighting, 8K surface detail. Close-up on kid's face, 9:16 vertical framing. Thai boy, 5-7 years old, chubby cheeks, warm brown skin, bright wide dark eyes — still sitting on the floor. Eyes tracking grandpa's retreating figure off-frame. Expression transitioning in real-time: awe → deep admiration → the scheming grin returning with fresh plotting energy. The grin is back. Eyes narrowing slightly with new determination. Dried tear tracks still visible as faint lines on cheeks. Slight pink flush remaining. Expression clearly says: 'I need to try that again, but bigger.' Warm amber light catches the eyes and grin. Karamucho bag visible blurred in background as grandpa carries it away — a promise of round two. Reference product image for blurred bag in background. This is a product reference frame."
+    }
+  ]
+}

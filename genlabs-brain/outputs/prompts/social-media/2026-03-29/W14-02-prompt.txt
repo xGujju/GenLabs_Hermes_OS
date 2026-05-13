@@ -1,0 +1,13 @@
+Hyper-realistic 3D commercial render, Octane render quality, Unreal Engine 5 cinematic precision. A hub-and-spoke platform resize showcase in deep volumetric cinematic space against #0b0f1a matte charcoal void. Center: a single hyper-realistic vitamin supplement bottle with brushed titanium cap and amber glass body exhibiting subsurface scattering warm internal glow, elevated on a dramatic glowing octagonal 3D podium with matte dark surface and #ff6a00 orange rim glow at base edge. Surrounding the center: 4 floating frosted glassmorphic 3D volumes arranged in concentric radial geometry emanating from the center hero — each volume contains the same vitamin bottle rendered at different aspect ratios. Each volume has a glowing 3D holographic platform icon above it: Instagram crystal prism, TikTok volumetric badge, Lazada sculpted emblem, LINE luminous sphere — all rendered as physical 3D glass holograms, NOT flat SVG icons. Pulsating orange laser beam connections traverse 3D space from the center podium to each floating volume. Format ratio labels "4:5", "9:16", "1:1", "1200x1200" rendered as luminous technical geometry floating beside each panel. Deep depth of field blurring the background routing tracks.
+
+CRITICAL TEXT RULES — render these exact Thai strings:
+TOP TITLE: "1 รูป → ครบทุกแพลตฟอร์ม" — ultra-sleek variable-weight modern sans-serif Kanit Bold equivalent, white #ffffff, physical 3D typographic presence with micro-shadows, upper frame protected dark zone
+LEFT PANEL LABEL: "Instagram 4:5" — crisp white UI label on frosted glass
+RIGHT PANEL LABEL: "TikTok 9:16" — crisp white UI label
+BOTTOM LEFT LABEL: "Lazada 1:1" — crisp white UI label
+BOTTOM RIGHT LABEL: "LINE 1200x1200" — crisp white UI label
+BOTTOM CTA: "วิตามินตัวเดียว ภาพพร้อมลงทุกขนาด — GenLabs" — bold white, bottom frame
+
+STYLE: Octane render quality, hub-and-spoke radial composition, cinematic Z-axis depth, physically based rendering, holographic icon cluster
+COLORS: #0b0f1a primary background, #05070d deep void edges, #ff6a00 podium glow and laser beams, #ff7a1a warm halo falloff, #ffffff text and edge accents
+Reserve clean top-center logo area — do not render GenLabs logo in image.

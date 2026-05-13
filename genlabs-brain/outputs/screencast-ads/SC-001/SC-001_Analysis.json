@@ -1,0 +1,49 @@
+{
+  "product_type": "food packaging",
+  "product_detail": "Dutchie 0% fat high fiber coconut yogurt cup",
+  "feature_shown": "AI product photography generation",
+  "output_count": 10,
+  "output_styles": [
+    "Studio Clean",
+    "Product Focus",
+    "Motion",
+    "Clean Creator",
+    "Bold Graphic",
+    "Selfie"
+  ],
+  "key_moments": [
+    {
+      "timestamp_sec": 0.0,
+      "event": "recording_start"
+    },
+    {
+      "timestamp_sec": 0.0,
+      "event": "upload_start",
+      "description": "user taps the upload area"
+    },
+    {
+      "timestamp_sec": 20.0,
+      "event": "generation_start",
+      "description": "user taps 'Quick Generate' button"
+    },
+    {
+      "timestamp_sec": 105.0,
+      "event": "reveal_start",
+      "description": "first generated image appears"
+    },
+    {
+      "timestamp_sec": 273.0,
+      "event": "recording_end"
+    }
+  ],
+  "static_segments": [
+    {
+      "start_sec": 37.0,
+      "end_sec": 104.0,
+      "reason": "ai_processing_wait"
+    }
+  ],
+  "duration_sec": 273.0,
+  "suggested_hook": "ถ่ายรูปสินค้าในร้านมาแค่นี้ แต่ GenLabs เปลี่ยนเป็นรูปโฆษณาสวยๆ ได้เป็นร้อยแบบในคลิกเดียว!",
+  "category": "food"
+}
